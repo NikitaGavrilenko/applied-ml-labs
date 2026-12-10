@@ -1,5 +1,6 @@
 """Train and evaluate discrete MARL policies on fixed MIRACL search results."""
 from __future__ import annotations
+import argparse
 import csv
 import json
 import random
@@ -39,9 +40,9 @@ def load(split):
     return rows, labels
 
 
-def episode(model, row, qrels, training=False, communication=True, stress=False, baseline=False):
+def episode(model, row, qrels, training=False, communication=True, stress=False, baseline=False, cost=.02):
     n = 1 if model is not None and model.n_agents == 1 else 2
-    env = SearchEnvironment(row, qrels, n_agents=n, communication=communication, stress=stress)
+    env = SearchEnvironment(row, qrels, n_agents=n, communication=communication, stress=stress, cost=cost)
     batch = {key: [] for key in ('obs', 'mask', 'actions', 'rewards', 'next_obs', 'next_mask', 'dones')}
     rewards = 0.0
     while True:
@@ -75,9 +76,9 @@ def average(rows, key):
     return float(np.mean([r[key] for r in rows]))
 
 
-def main():
+def main(results=RESULTS):
     torch.set_num_threads(1)
-    RESULTS.mkdir(exist_ok=True)
+    results.mkdir(parents=True, exist_ok=True)
     splits = {s: load(s) for s in ('train', 'validation', 'test', 'application')}
     history, metrics, predictions, validation = [], [], [], []
     trained = {}
@@ -97,13 +98,13 @@ def main():
             elapsed = time.perf_counter() - started
             validation.append({'method': method, 'seed': seed, 'recall': average(val, 'recall'), 'searches': average(val, 'searches'), 'selection_score': score, 'training_seconds': elapsed})
             trained[method, seed] = model
-            torch.save(model, RESULTS / f'{method}_{seed}.pt')
-            write_csv(RESULTS / 'learning.csv', history)
-            write_csv(RESULTS / 'validation.csv', validation)
+            torch.save(model, results / f'{method}_{seed}.pt')
+            write_csv(results / 'learning.csv', history)
+            write_csv(results / 'validation.csv', validation)
             print(f'{method} seed={seed} val={score:.4f} elapsed={elapsed:.1f}s', flush=True)
     candidates = METHODS[:-1]
     winner = max(candidates, key=lambda m: np.mean([r['selection_score'] for r in validation if r['method'] == m]))
-    (RESULTS / 'selection.json').write_text(json.dumps({'rule': 'mean validation recall - 0.02 * mean search calls, across seeds; only MARL methods', 'winner': winner, 'seeds': SEEDS}, ensure_ascii=False, indent=2), encoding='utf-8')
+    (results / 'selection.json').write_text(json.dumps({'rule': 'mean validation recall - 0.02 * mean search calls, across seeds; only MARL methods', 'winner': winner, 'seeds': SEEDS}, ensure_ascii=False, indent=2), encoding='utf-8')
     for method in METHODS + ['equal_allocation']:
         seeds = [0] if method == 'equal_allocation' else SEEDS
         for seed in seeds:
@@ -119,12 +120,14 @@ def main():
                 for row in values:
                     predictions.append({'method': method, 'seed': seed, 'case': case, **row})
                 metrics.append({'method': method, 'seed': seed, 'case': case, **{k: average(values, k) for k in ('recall','hit','precision','searches','selected','duplicate_searches','reward')}, 'mask_checks': sum(v['mask_checks'] for v in values), 'invalid_actions': sum(v['invalid_actions'] for v in values), 'evaluation_seconds': elapsed, 'queries': len(values)})
-    write_csv(RESULTS / 'learning.csv', history)
-    write_csv(RESULTS / 'validation.csv', validation)
-    write_csv(RESULTS / 'metrics.csv', metrics)
-    write_csv(RESULTS / 'predictions.csv', predictions)
+    write_csv(results / 'learning.csv', history)
+    write_csv(results / 'validation.csv', validation)
+    write_csv(results / 'metrics.csv', metrics)
+    write_csv(results / 'predictions.csv', predictions)
     print('Selected on validation:', winner, flush=True)
 
 
 if __name__ == '__main__':
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--results-dir', type=Path, default=RESULTS)
+    main(parser.parse_args().results_dir)

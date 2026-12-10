@@ -9,6 +9,16 @@
   "maximum_search_calls": 4,
   "search_cost": 0.02,
   "hidden_size": 32,
+  "optimizer": "Adam",
+  "learning_rate": 0.0003,
+  "discount": 0.99,
+  "entropy_coefficient": 0.01,
+  "gradient_norm_limit": 10,
+  "q_exploration_epsilon": 0.10,
+  "target_update_episodes": 25,
+  "ppo_clip": 0.2,
+  "ppo_optimizer_steps_per_episode": 4,
+  "torch_cpu_threads": 1,
   "selection": "validation mean recall minus 0.02 times mean search calls; average over seeds",
-  "note": "The executable experiment.py defines the active settings; this file documents them."
+  "note": "experiment.py, environment.py and algorithms.py define the active settings; this file documents them."
 }

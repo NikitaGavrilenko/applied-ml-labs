@@ -3,3 +3,4 @@ results/*.pt
 __pycache__/
 *.pyc
 qa_report/
+verification/

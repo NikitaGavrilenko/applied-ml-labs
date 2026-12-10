@@ -59,6 +59,8 @@ class SearchEnvironment:
         return obs, mask
 
     def step(self, actions):
+        if self.t >= 2 * self.rounds:
+            raise ValueError('Episode has already ended')
         _, mask = self.observe()
         self.mask_checks += len(actions)
         if len(actions) != self.n or any(int(a) != a or a < 0 or a >= self.ACTIONS or not mask[i, int(a)] for i, a in enumerate(actions)):

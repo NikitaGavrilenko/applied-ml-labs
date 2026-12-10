@@ -20,7 +20,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--refresh-data', action='store_true', help='recreate query splits and search cache')
     parser.add_argument('--skip-report', action='store_true', help='skip Word report generation')
+    parser.add_argument('--results-dir', type=Path, default=ROOT / 'results',
+                        help='write measurements to this directory')
     args = parser.parse_args()
+    results = args.results_dir.resolve()
+    if results != ROOT / 'results' and not args.skip_report:
+        parser.error('Use --skip-report with a separate --results-dir')
     os.environ.setdefault('PYTHONIOENCODING', 'utf-8')
     retrieval = ROOT / 'data' / 'retrieval_full'
     expected = [retrieval / f'{x}.jsonl' for x in ('train', 'validation', 'test', 'application')]
@@ -34,18 +39,17 @@ def main():
         if digest != meta['splits'][path.stem]['sha256']:
             raise RuntimeError(f'Контрольная сумма выдачи не совпадает: {path}')
     run('test_environment.py')
-    run('experiment.py')
-    run('analysis_results.py')
+    run('experiment.py', '--results-dir', str(results))
+    run('analysis_results.py', '--results-dir', str(results))
+    run('penalty_ablation.py', '--results-dir', str(results))
+    run('verify_results.py', '--results-dir', str(results))
     if not args.skip_report:
         runtime = Path.home() / '.cache/codex-runtimes/codex-primary-runtime/dependencies'
-        node = runtime / 'node/bin/node.exe'
         doc_python = runtime / 'python/python.exe'
-        marker = Path.home() / '.codex/plugins/cache/openai-primary-runtime/documents/26.1026.10807/skills/documents/container_tools/mark_artifact_operation_started.mjs'
-        if not all(p.is_file() for p in (node, doc_python, marker)):
+        if not doc_python.is_file():
             raise FileNotFoundError('Результаты готовы, но для сборки Word необходим bundled runtime Codex; см. README')
-        subprocess.run([str(node), str(marker), '--operation-kind', 'create', '--expected-output-count', '1', '--output-format', 'docx'], check=True, cwd=ROOT)
         subprocess.run([str(doc_python), str(ROOT / 'build_report.py')], check=True, cwd=ROOT)
-    print('Расчёты завершены; для нового Word требуется визуальная проверка страниц.', flush=True)
+    print('Расчёты завершены.', flush=True)
 
 
 if __name__ == '__main__':

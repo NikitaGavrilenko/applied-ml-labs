@@ -1,3 +1,16 @@
 identical_parameters: True
 recall_equal: True
 searches_equal: True
+
+Проверка 2026-12-10, Windows, CPU
+Методичка в assignment и Downloads: SHA-256 9fab70ec96b4068d52d16f80dd970903b741bab19036ffbe96be2f04893cd828
+Python 3.10.20, PyTorch 2.12.1+cpu, NumPy 2.2.6, pandas 2.3.3, SciPy 1.15.3, Matplotlib 3.10.9
+D:\Anaconda3\python.exe data_pipeline.py --precompute --target verification/data
+D:\Anaconda3\envs\ml\python.exe run_all.py --skip-report --results-dir verification/final-replay
+D:\Anaconda3\envs\ml\python.exe verify_results.py --replay-dir verification/final-replay --recreated-data verification/data
+D:\Anaconda3\envs\ml\python.exe -m unittest -v test_environment
+4 теста прошли. Изолированное обучение воспроизвело кривые, validation, выбор и все прогнозы, включая дополнительную абляцию штрафа. Из замеров времени совпадение не требовалось.
+SHA-256 полного индекса совпал. Метки и выдача для 750 запросов воспроизведены. Сравнение выдачи исключало время ответа.
+Проверено 7900 основных прогнозов и 750 прогнозов абляции штрафа. 63200 проверок маски и 0 нарушений в основных эпизодах. Максимум 4 вызова.
+Word 2024: визуально просмотрены 11 страниц. Сверены 80 ячеек метрик и 2 встроенных графика.
+report_lab3.docx SHA-256: acf5276e787cc86b599a5f58b5fb96e41a7a21b0c4cc70c490464eb800073afd

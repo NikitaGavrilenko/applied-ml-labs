@@ -25,6 +25,9 @@ class EnvironmentTests(unittest.TestCase):
         self.assertEqual(e.searches, 4)
         self.assertEqual(e.selected, ['00'])
         self.assertEqual(e.metrics()['recall'], 1)
+        with self.assertRaisesRegex(ValueError, 'already ended'):
+            e.step([1, 1])
+        self.assertEqual(e.searches, 4)
 
     def test_invalid_actions_raise(self):
         e = SearchEnvironment(self.row, {})

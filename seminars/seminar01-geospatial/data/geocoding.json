@@ -1,0 +1,62 @@
+{
+  "school": {
+    "fetched_at": "2026-12-10T23:14:35+03:00",
+    "endpoint": "https://nominatim.openstreetmap.org/search",
+    "params": {
+      "q": "Малый Знаменский переулок 7/10с5, Москва",
+      "format": "jsonv2",
+      "limit": 5
+    },
+    "result": {
+      "place_id": 195962113,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2424379,
+      "lat": "55.7485653",
+      "lon": "37.6051383",
+      "category": "building",
+      "type": "school",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "7/10 с5, Малый Знаменский переулок, 34, район Хамовники, Москва, Центральный федеральный округ, 119019, Россия",
+      "boundingbox": [
+        "55.7483761",
+        "55.7488676",
+        "37.6044292",
+        "37.6055819"
+      ]
+    }
+  },
+  "university": {
+    "fetched_at": "2026-12-10T23:14:36+03:00",
+    "endpoint": "https://nominatim.openstreetmap.org/search",
+    "params": {
+      "q": "4-й Вешняковский проезд 4к1, Москва",
+      "format": "jsonv2",
+      "limit": 5
+    },
+    "result": {
+      "place_id": 194311731,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 129710008,
+      "lat": "55.7181590",
+      "lon": "37.7951055",
+      "category": "building",
+      "type": "university",
+      "place_rank": 30,
+      "importance": 8.908293278396304e-05,
+      "addresstype": "building",
+      "name": "",
+      "display_name": "4 к1, 4-й Вешняковский проезд, Рязанский район, Москва, Центральный федеральный округ, 109456, Россия",
+      "boundingbox": [
+        "55.7178406",
+        "55.7184915",
+        "37.7949229",
+        "37.7954531"
+      ]
+    }
+  }
+}

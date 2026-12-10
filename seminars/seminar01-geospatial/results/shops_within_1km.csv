@@ -1,0 +1,2 @@
+osm_id,osm_url,name,brand,shop,address_osm,lat,lon,distance_m,fetched_at,osm_base,source
+node/1769543081,https://www.openstreetmap.org/node/1769543081,Красное&Белое,Красное&Белое,alcohol,,55.7228029,37.8036288,744.2137626,2026-12-10T23:15:31+03:00,2026-12-10T20:13:50Z,https://maps.mail.ru/osm/tools/overpass/api/interpreter

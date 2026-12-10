@@ -1,0 +1,6110 @@
+{
+  "fetched_at": "2026-12-10T23:15:31+03:00",
+  "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+  "bbox_s_w_n_e": [
+    55.7071902,
+    37.7756707,
+    55.729125,
+    37.8145298
+  ],
+  "query": "[out:json][timeout:35];\nnwr[\"shop\"](55.7071902,37.7756707,55.729125,37.8145298);\nout center;",
+  "response": {
+    "version": 0.6,
+    "generator": "Overpass API 0.7.62.4 2390de5a",
+    "osm3s": {
+      "timestamp_osm_base": "2026-12-10T20:13:50Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+    },
+    "elements": [
+      {
+        "type": "node",
+        "id": 324356810,
+        "lat": 55.7158121,
+        "lon": 37.7881119,
+        "tags": {
+          "opening_hours": "Mo-Fr 08:00-20:00, Sa-Su 09:00-18:00",
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 563899628,
+        "lat": 55.719149,
+        "lon": 37.7788044,
+        "tags": {
+          "addr:country": "RU",
+          "alt_name": "Перекрёсток",
+          "brand": "Перекрёсток",
+          "brand:en": "Perekryostok",
+          "brand:wikidata": "Q1684639",
+          "check_date": "2022-06-04",
+          "contact:facebook": "https://www.facebook.com/perekrestok",
+          "contact:instagram": "http://instagram.com/perekrestok",
+          "contact:ok": "https://ok.ru/perekrestok.shop",
+          "contact:phone": "+7 800 2009555",
+          "contact:twitter": "https://twitter.com/perekrestok",
+          "contact:vk": "https://vk.com/perekrestok_shop",
+          "contact:website": "https://www.perekrestok.ru",
+          "name": "Перекрёсток",
+          "name:en": "Perekryostok",
+          "opening_hours": "24/7",
+          "operator": "Торговый дом \"ПЕРЕКРЕСТОК\"",
+          "operator:wikidata": "Q1684639",
+          "operator:wikipedia": "ru:Перекрёсток (сеть магазинов)",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 930438278,
+        "lat": 55.7203912,
+        "lon": 37.7861634,
+        "tags": {
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "shop": "supermarket",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 985215440,
+        "lat": 55.7145299,
+        "lon": 37.8049894,
+        "tags": {
+          "name": "Монетка",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1116845406,
+        "lat": 55.7217884,
+        "lon": 37.8135394,
+        "tags": {
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "contact:email": "vopros@5ka.ru",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:ok": "https://ok.ru/pyaterochka",
+          "contact:phone": "+7 800 5555505",
+          "contact:vk": "https://vk.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:ru": "Пятёрочка",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1401461423,
+        "lat": 55.7158232,
+        "lon": 37.7976176,
+        "tags": {
+          "brand": "МТС",
+          "brand:wikidata": "Q1368919",
+          "brand:wikipedia": "ru:МТС (компания)",
+          "check_date": "2023-01-27",
+          "contact:facebook": "https://www.facebook.com/mts",
+          "contact:ok": "https://ok.ru/mts",
+          "contact:phone": "+7 800 2500890",
+          "contact:twitter": "https://twitter.com/ru_mts",
+          "contact:vk": "https://vk.com/mts",
+          "contact:website": "https://moskva.mts.ru/",
+          "name": "МТС",
+          "name:en": "MTS",
+          "office": "telecommunication",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "operator:wikidata": "Q1368919",
+          "operator:wikipedia": "ru:МТС (компания)",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "mobile_phone",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1769543081,
+        "lat": 55.7228029,
+        "lon": 37.8036288,
+        "tags": {
+          "brand": "Красное&Белое",
+          "brand:wikidata": "Q24933790",
+          "brand:wikipedia": "ru:Красное & Белое",
+          "contact:facebook": "https://www.facebook.com/krasnoe.beloe",
+          "contact:instagram": "https://www.instagram.com/krasnoebeloe",
+          "contact:ok": "https://ok.ru/krasnoebeloe",
+          "contact:telegram": "+7 922 7033000",
+          "contact:viber": "+7 922 7033000",
+          "contact:vk": "https://vk.com/krasnoebeloe",
+          "contact:website": "https://krasnoeibeloe.ru",
+          "contact:whatsapp": "+7 922 7033000",
+          "name": "Красное&Белое",
+          "opening_hours": "Mo-Su 09:00-22:05",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1789132239,
+        "lat": 55.7210838,
+        "lon": 37.7863761,
+        "tags": {
+          "shop": "greengrocer"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1789132246,
+        "lat": 55.7207068,
+        "lon": 37.7872204,
+        "tags": {
+          "alt_name": "Перекрёсток",
+          "brand": "Перекрёсток",
+          "brand:en": "Perekryostok",
+          "brand:wikidata": "Q1684639",
+          "check_date": "2023-04-14",
+          "contact:facebook": "https://www.facebook.com/perekrestok",
+          "contact:instagram": "http://instagram.com/perekrestok",
+          "contact:ok": "https://ok.ru/perekrestok.shop",
+          "contact:phone": "+7 495 6628888",
+          "contact:twitter": "https://twitter.com/perekrestok",
+          "contact:vk": "https://vk.com/perekrestok_shop",
+          "contact:website": "https://www.perekrestok.ru",
+          "name": "Перекрёсток",
+          "name:en": "Perekryostok",
+          "opening_hours": "24/7",
+          "operator": "Торговый дом \"ПЕРЕКРЕСТОК\"",
+          "operator:wikidata": "Q1684639",
+          "operator:wikipedia": "ru:Перекрёсток (сеть магазинов)",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "supermarket",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1804248552,
+        "lat": 55.7220416,
+        "lon": 37.7843219,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1813894002,
+        "lat": 55.7213871,
+        "lon": 37.7833441,
+        "tags": {
+          "description": "Запчасти для китайских автомобилей",
+          "name": "Агатол",
+          "shop": "car_parts",
+          "website": "https://www.agatol.ru/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1951809500,
+        "lat": 55.7079094,
+        "lon": 37.7881537,
+        "tags": {
+          "name": "Подружка",
+          "opening_hours": "09:00-21:00",
+          "phone": "+7 495 9268082",
+          "shop": "chemist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2154222708,
+        "lat": 55.7191886,
+        "lon": 37.7788838,
+        "tags": {
+          "brand": "М.Видео",
+          "check_date": "2022-06-04",
+          "contact:email": "24@mvideo.ru",
+          "contact:facebook": "https://www.facebook.com/mvideo.ru",
+          "contact:instagram": "https://www.instagram.com/mvideo_ru/",
+          "contact:ok": "https://ok.ru/mvideo",
+          "contact:phone": "+7 800 6007775",
+          "contact:twitter": "https://twitter.com/mvideo",
+          "contact:vk": "https://vk.com/mvideo",
+          "contact:website": "https://www.mvideo.ru",
+          "name": "М.Видео",
+          "name:en": "M.Video",
+          "note": "второй этаж",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "operator": "МВМ",
+          "ref": "53",
+          "shop": "electronics"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2237702413,
+        "lat": 55.7138717,
+        "lon": 37.793007,
+        "tags": {
+          "brand": "Магнолия",
+          "contact:email": "magnolia@tcfoods.ru",
+          "contact:website": "http://www.mgnl.ru",
+          "name": "Магнолия",
+          "opening_hours": "24/7",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2260710047,
+        "lat": 55.713089,
+        "lon": 37.7956195,
+        "tags": {
+          "name": "Универмаг",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2264535614,
+        "lat": 55.7178272,
+        "lon": 37.7854288,
+        "tags": {
+          "shop": "perfumery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2264535623,
+        "lat": 55.7169548,
+        "lon": 37.79254,
+        "tags": {
+          "shop": "video"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2264535634,
+        "lat": 55.717406,
+        "lon": 37.7883752,
+        "tags": {
+          "contact:website": "http://volento.com/",
+          "name": "VoLento",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2264535637,
+        "lat": 55.717749,
+        "lon": 37.7856953,
+        "tags": {
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2264535638,
+        "lat": 55.717783,
+        "lon": 37.7863795,
+        "tags": {
+          "beauty": "nails;pedicure;spa",
+          "email": "info@studioempire.ru",
+          "name": "Эмпайр",
+          "name:en": "Empire",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "phone": "+7 499 7849947",
+          "shop": "beauty",
+          "website": "http://www.studioempire.ru"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2525214332,
+        "lat": 55.7083763,
+        "lon": 37.809834,
+        "tags": {
+          "name": "Раменский деликатес",
+          "opening_hours": "Mo-Sa 09:00-21:00; Su 09:00-19:00",
+          "shop": "butcher",
+          "website": "https://www.ramen.ru/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2525214335,
+        "lat": 55.7116275,
+        "lon": 37.8069324,
+        "tags": {
+          "name": "продукты",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2525214726,
+        "lat": 55.7095144,
+        "lon": 37.8065761,
+        "tags": {
+          "female": "yes",
+          "male": "yes",
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2525214744,
+        "lat": 55.709586,
+        "lon": 37.8068889,
+        "tags": {
+          "inscription": "Продукты",
+          "opening_hours": "24/7",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2620156319,
+        "lat": 55.7224803,
+        "lon": 37.8129217,
+        "tags": {
+          "building": "kiosk",
+          "building:levels": "1",
+          "shop": "newsagent"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2620156321,
+        "lat": 55.7225181,
+        "lon": 37.812978,
+        "tags": {
+          "building": "kiosk",
+          "building:levels": "1",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2624358983,
+        "lat": 55.7202734,
+        "lon": 37.7857237,
+        "tags": {
+          "name": "Электромонтаж",
+          "opening_hours": "Mo-Fr 08:00-20:00; Sa,Su 09:00-18:00",
+          "shop": "hardware"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2639593434,
+        "lat": 55.721371,
+        "lon": 37.7876137,
+        "tags": {
+          "check_date": "2023-04-14",
+          "name": "Эконом-класс",
+          "phone": "89266324088",
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3055094938,
+        "lat": 55.7138195,
+        "lon": 37.7931508,
+        "tags": {
+          "brand": "Мосцветторг",
+          "brand:wikidata": "Q110253943",
+          "check_date": "2022-10-07",
+          "name": "Мосцветторг",
+          "opening_hours": "Mo-Su 08:00-22:00",
+          "phone": "+7 495 7409015",
+          "shop": "florist",
+          "website": "https://moscvettorg.ru"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3055316705,
+        "lat": 55.7156852,
+        "lon": 37.7788666,
+        "tags": {
+          "opening_hours": "24/7",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3059855489,
+        "lat": 55.7149589,
+        "lon": 37.7869211,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3063839355,
+        "lat": 55.7172948,
+        "lon": 37.7917854,
+        "tags": {
+          "name": "Фонбет",
+          "shop": "bookmaker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3063839396,
+        "lat": 55.7165248,
+        "lon": 37.7850099,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3173717111,
+        "lat": 55.7123705,
+        "lon": 37.7769476,
+        "tags": {
+          "check_date": "2025-04-27",
+          "contact:email": "ShopAGA.M34@amag.ru",
+          "contact:phone": "+7 499 1722757",
+          "contact:website": "https://www.amag.ru/shops/838/",
+          "name": "Автомаг",
+          "opening_hours": "24/7",
+          "operator": "Автохимия-Инвест",
+          "shop": "car_parts"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3181911832,
+        "lat": 55.7158872,
+        "lon": 37.7902904,
+        "tags": {
+          "contact:phone": "+7 495 1500503",
+          "contact:website": "http://www.gorod-krasoti.com/",
+          "name": "Город красоты",
+          "opening_hours": "Mo-Sa 09:00-21:00; Su 09:00-21:00",
+          "shop": "beauty"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3181911833,
+        "lat": 55.7162353,
+        "lon": 37.7912057,
+        "tags": {
+          "name": "Студия Маникюра Лены Лениной",
+          "phone": "+7 964 6443306",
+          "shop": "beauty",
+          "website": "https://llmanikur.ru/?refresh=255639"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3181911834,
+        "lat": 55.7161774,
+        "lon": 37.7911212,
+        "tags": {
+          "name": "Царь-продукт",
+          "shop": "convenience",
+          "website": "http://king-food.ru"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3185150217,
+        "lat": 55.7226103,
+        "lon": 37.7973664,
+        "tags": {
+          "comment": "билетные кассы для ж/д, есть автоматы",
+          "shop": "ticket",
+          "tickets:suburban_train": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3185150218,
+        "lat": 55.7226773,
+        "lon": 37.7977941,
+        "tags": {
+          "comment": "билетные кассы для ж/д, есть автоматы",
+          "shop": "ticket",
+          "tickets:suburban_train": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3188936312,
+        "lat": 55.7166378,
+        "lon": 37.7922987,
+        "tags": {
+          "name": "Читай Город",
+          "opening_hours": "Mo-Su 09:00-22:00",
+          "shop": "books"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3188936814,
+        "lat": 55.7167468,
+        "lon": 37.7928349,
+        "tags": {
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3188964033,
+        "lat": 55.7194964,
+        "lon": 37.7773746,
+        "tags": {
+          "name": "Подсолнух",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3207332961,
+        "lat": 55.7117483,
+        "lon": 37.7773512,
+        "tags": {
+          "addr:housenumber": "11/16",
+          "addr:street": "Зеленодольская улица",
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "check_date": "2022-11-12",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyatyorochka",
+          "operator": "Пятерочка",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3233995480,
+        "lat": 55.7226912,
+        "lon": 37.8042025,
+        "tags": {
+          "shop": "dry_cleaning"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3233995482,
+        "lat": 55.7227619,
+        "lon": 37.8042753,
+        "tags": {
+          "shop": "pet"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3361166243,
+        "lat": 55.7140619,
+        "lon": 37.7836004,
+        "tags": {
+          "check_date": "2022-10-28",
+          "name": "Магнит",
+          "opening_hours": "08:00-23:00",
+          "operator": "ОАО «Магнит»",
+          "phone": "+7 800 2009002",
+          "shop": "supermarket",
+          "website": "http://magnit-info.ru/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3440406798,
+        "lat": 55.7177498,
+        "lon": 37.785493,
+        "tags": {
+          "name": "Мама Маркет",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3657858000,
+        "lat": 55.7220843,
+        "lon": 37.78416,
+        "tags": {
+          "addr:city": "Москва",
+          "addr:housenumber": "47",
+          "addr:postcode": "109428",
+          "addr:street": "улица Михайлова",
+          "description": "Магазин профессиональной косметики для волос",
+          "shop": "cosmetics"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3706072764,
+        "lat": 55.7181583,
+        "lon": 37.7843787,
+        "tags": {
+          "brand": "Coral Travel",
+          "brand:wikidata": "Q58011479",
+          "name": "Coral Travel",
+          "shop": "travel_agency"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3707616000,
+        "lat": 55.7169145,
+        "lon": 37.7925441,
+        "tags": {
+          "brand": "Дикси",
+          "brand:wikidata": "Q4161561",
+          "brand:wikipedia": "ru:Дикси (сеть магазинов)",
+          "contact:email": "info@dixy.ru",
+          "contact:phone": "+7 800 1011001",
+          "contact:website": "https://dixy.ru",
+          "name": "Дикси",
+          "name:en": "Dixy",
+          "name:fa": "دیکسی",
+          "opening_hours": "Mo-Su 09:00-22:00",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3707616006,
+        "lat": 55.7167765,
+        "lon": 37.7927559,
+        "tags": {
+          "brand": "МегаФон",
+          "brand:wikidata": "Q1720713",
+          "brand:wikipedia": "ru:Мегафон (компания)",
+          "contact:facebook": "https://www.facebook.com/MegaFon.ru",
+          "contact:habrahabr": "https://habrahabr.ru/company/megafon",
+          "contact:ok": "https://ok.ru/megafon",
+          "contact:phone": "+7 800 5500500",
+          "contact:twitter": "https://twitter.com/megafonru",
+          "contact:vk": "https://vk.com/megafon",
+          "contact:website": "https://megafon.ru",
+          "contact:youtube": "https://www.youtube.com/user/MegaFonTV",
+          "name": "МегаФон",
+          "name:en": "MegaFon",
+          "office": "telecommunication",
+          "operator:wikidata": "Q1720713",
+          "operator:wikipedia": "ru:Мегафон (компания)",
+          "shop": "mobile_phone"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3707616007,
+        "lat": 55.7167031,
+        "lon": 37.7928146,
+        "tags": {
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3707616009,
+        "lat": 55.7167106,
+        "lon": 37.7927811,
+        "tags": {
+          "inscription": "Соки, воды, табак",
+          "shop": "kiosk"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3713721625,
+        "lat": 55.7172211,
+        "lon": 37.7954238,
+        "tags": {
+          "check_date": "2022-10-14",
+          "name": "Страна цветов",
+          "opening_hours": "08:00-21:00",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3724545055,
+        "lat": 55.717393,
+        "lon": 37.7872058,
+        "tags": {
+          "name": "Белье, одежда",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3724545059,
+        "lat": 55.7183557,
+        "lon": 37.7884374,
+        "tags": {
+          "shop": "optician"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3724545060,
+        "lat": 55.7185582,
+        "lon": 37.7872224,
+        "tags": {
+          "brand": "МясновЪ",
+          "contact:email": "info@coolclever.ru",
+          "contact:facebook": "https://www.facebook.com/myasnov.russia",
+          "contact:instagram": "https://instagram.com/myasnov.russia/",
+          "contact:vk": "https://vk.com/myasnov.russia",
+          "contact:website": "https://www.myasnov.ru/",
+          "name": "МясновЪ",
+          "organic": "only",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3724545061,
+        "lat": 55.7187105,
+        "lon": 37.7862442,
+        "tags": {
+          "name": "Ferlenz",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "shoes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248069,
+        "lat": 55.716737,
+        "lon": 37.7927627,
+        "tags": {
+          "addr:housenumber": "46 к4",
+          "addr:street": "Рязанский проспект",
+          "description": "Колбасы",
+          "name": "Ремит",
+          "name:en": "Remit",
+          "opening_hours": "Mo-Fr 09:00-22:00; Sa-Su 09:00-21:00",
+          "operator": "ООО \"Мясоперерабатывающий завод РЕМИТ\"",
+          "phone": "+7 800 2006265",
+          "shop": "butcher"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248070,
+        "lat": 55.7170237,
+        "lon": 37.7923083,
+        "tags": {
+          "name": "Вкусные колбасы",
+          "shop": "butcher"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248073,
+        "lat": 55.716056,
+        "lon": 37.7928152,
+        "tags": {
+          "shop": "optician"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248104,
+        "lat": 55.716832,
+        "lon": 37.7927561,
+        "tags": {
+          "shop": "newsagent"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248105,
+        "lat": 55.7168623,
+        "lon": 37.7927794,
+        "tags": {
+          "shop": "newsagent"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248108,
+        "lat": 55.7171088,
+        "lon": 37.7917256,
+        "tags": {
+          "contact:phone": "+7 800 2501955",
+          "contact:website": "https://sunlight.net/lombard",
+          "name": "Sunlight",
+          "opening_hours": "Mo-Su 10:00-21:00",
+          "shop": "pawnbroker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248109,
+        "lat": 55.7171186,
+        "lon": 37.7916665,
+        "tags": {
+          "shop": "gift"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248110,
+        "lat": 55.7171284,
+        "lon": 37.7916074,
+        "tags": {
+          "name": "Ивановский трикотаж",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248112,
+        "lat": 55.7171481,
+        "lon": 37.7914893,
+        "tags": {
+          "name": "Красно Золото",
+          "opening_hours": "Mo-Sa 10:00-21:00; Su 10:00-19:00",
+          "shop": "jewelry"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248113,
+        "lat": 55.7171703,
+        "lon": 37.7913019,
+        "tags": {
+          "name": "Элизэ",
+          "opening_hours": "10:00-21:00",
+          "shop": "cosmetics"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3728248114,
+        "lat": 55.7172687,
+        "lon": 37.7919468,
+        "tags": {
+          "inscription": "Мелочи по смешным ценам",
+          "name": "Мелочи по смешным ценам",
+          "shop": "houseware"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3737540625,
+        "lat": 55.7170334,
+        "lon": 37.7922318,
+        "tags": {
+          "brand": "Билайн",
+          "brand:wikidata": "Q402880",
+          "brand:wikipedia": "ru:Билайн",
+          "contact:email": "shop@beeline.ru",
+          "contact:ok": "https://ok.ru/beeline",
+          "contact:phone": "+7 800 7000611",
+          "contact:twitter": "https://twitter.com/Beeline_RUS",
+          "contact:vk": "https://vk.com/beeline",
+          "contact:website": "https://moskva.beeline.ru/",
+          "contact:youtube": "https://www.youtube.com/user/beelineru",
+          "name": "Билайн",
+          "name:en": "Beeline",
+          "office": "telecommunication",
+          "opening_hours": "Mo-Su 09:00-22:00",
+          "shop": "mobile_phone"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3746254381,
+        "lat": 55.7172478,
+        "lon": 37.7953253,
+        "tags": {
+          "check_date": "2022-10-14",
+          "inscription": "Оптика",
+          "name": "Лорнет-м",
+          "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
+          "shop": "optician",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3866819763,
+        "lat": 55.7145994,
+        "lon": 37.8036649,
+        "tags": {
+          "name": "Мясницкий Ряд",
+          "shop": "butcher"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3866819764,
+        "lat": 55.7145059,
+        "lon": 37.8040509,
+        "tags": {
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:ru": "Пятёрочка",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "name:ru": "Пятёрочка",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3866819766,
+        "lat": 55.7145722,
+        "lon": 37.8037722,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3939206190,
+        "lat": 55.716211,
+        "lon": 37.7911719,
+        "tags": {
+          "name": "Мир цветов",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4023948429,
+        "lat": 55.7208355,
+        "lon": 37.7860015,
+        "tags": {
+          "name": "Артэкс",
+          "shop": "mobile_phone"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4023951797,
+        "lat": 55.7178442,
+        "lon": 37.7943619,
+        "tags": {
+          "building": "kiosk",
+          "building:levels": "1",
+          "inscription": "Пресса",
+          "shop": "newsagent"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4109737591,
+        "lat": 55.7154459,
+        "lon": 37.7975181,
+        "tags": {
+          "name": "Ателье",
+          "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
+          "shop": "tailor"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4127411090,
+        "lat": 55.7134425,
+        "lon": 37.7899795,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4127430389,
+        "lat": 55.7148548,
+        "lon": 37.7915857,
+        "tags": {
+          "name": "Ярмарка выходного дня",
+          "opening_hours": "Sa-Su 08:00-22:00",
+          "shop": "greengrocer"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4127719589,
+        "lat": 55.7145335,
+        "lon": 37.7912305,
+        "tags": {
+          "name": "Рублевский",
+          "shop": "butcher"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4127920338,
+        "lat": 55.7145059,
+        "lon": 37.7912219,
+        "tags": {
+          "name": "Благо",
+          "shop": "pawnbroker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4129606298,
+        "lat": 55.7148329,
+        "lon": 37.7913596,
+        "tags": {
+          "name": "Ясные зори",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4131222227,
+        "lat": 55.7148745,
+        "lon": 37.7913166,
+        "tags": {
+          "check_date": "2023-04-07",
+          "contact:phone": "+7 495 1500503",
+          "contact:website": "http://www.gorod-krasoti.com/",
+          "name": "Город красоты",
+          "opening_hours": "Mo-Sa 09:00-21:00; Su 09:00-20:00",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "beauty",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4145041397,
+        "lat": 55.7142322,
+        "lon": 37.7859532,
+        "tags": {
+          "addr:street": "Зеленодольская улица",
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:ru": "Пятёрочка",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "name:ru": "Пятёрочка",
+          "opening_hours": "Mo-Su 08:00-23:00",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4190198797,
+        "lat": 55.7145478,
+        "lon": 37.7910882,
+        "tags": {
+          "cuisine": "ossetian;pie",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4194040290,
+        "lat": 55.713494,
+        "lon": 37.7900743,
+        "tags": {
+          "shop": "butcher"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4194654089,
+        "lat": 55.713476,
+        "lon": 37.7901295,
+        "tags": {
+          "name:signed": "no",
+          "shop": "greengrocer"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4199392991,
+        "lat": 55.7118276,
+        "lon": 37.7881781,
+        "tags": {
+          "name": "Разанка-60",
+          "shop": "department_store"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4207738890,
+        "lat": 55.7146336,
+        "lon": 37.7914057,
+        "tags": {
+          "name": "Delice",
+          "opening_hours": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4272142393,
+        "lat": 55.7083583,
+        "lon": 37.7976117,
+        "tags": {
+          "shop": "car_repair"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4274164004,
+        "lat": 55.7147052,
+        "lon": 37.7992647,
+        "tags": {
+          "inscription": "Продукты",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4274166890,
+        "lat": 55.7152184,
+        "lon": 37.7994781,
+        "tags": {
+          "inscription": "Продукты",
+          "name": "Киб",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4291489565,
+        "lat": 55.7192003,
+        "lon": 37.8047524,
+        "tags": {
+          "opening_hours": "24/7",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4298227390,
+        "lat": 55.7148705,
+        "lon": 37.7868029,
+        "tags": {
+          "brand": "Отдохни",
+          "contact:email": "somelie@coolclever.ru",
+          "contact:facebook": "https://www.facebook.com/somelie.community",
+          "contact:instagram": "https://www.instagram.com/somelie__community",
+          "contact:vk": "https://vk.com/somelie.community",
+          "contact:website": "https://www.somelie.ru",
+          "drink:beer": "bottled",
+          "drink:cognac": "bottled",
+          "drink:soft_drink": "bottled",
+          "drink:sparkling_wine": "bottled",
+          "drink:vodka": "bottled",
+          "drink:whisky": "bottled",
+          "drink:wine": "bottled",
+          "name": "Отдохни",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4339753801,
+        "lat": 55.7081252,
+        "lon": 37.781917,
+        "tags": {
+          "name": "Тюль и шторы",
+          "shop": "curtain"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4375166889,
+        "lat": 55.7135318,
+        "lon": 37.7901871,
+        "tags": {
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4377447889,
+        "lat": 55.7166774,
+        "lon": 37.7924281,
+        "tags": {
+          "name": "Фото на документы",
+          "shop": "photo"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4380158691,
+        "lat": 55.7231314,
+        "lon": 37.7821054,
+        "tags": {
+          "check_date": "2022-12-02",
+          "internet_access": "wlan",
+          "opening_hours": "Mo-Fr 10:00-19:00",
+          "phone": "+7 926 7320104",
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4415068215,
+        "lat": 55.7226586,
+        "lon": 37.7846613,
+        "tags": {
+          "addr:housenumber": "3 с6",
+          "addr:street": "1-й Институтский проезд",
+          "name": "Акушерство.ру",
+          "name:en": "Akusherstvo.ru",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "phone": "+7 925 0856684",
+          "shop": "outpost",
+          "website": "https://www.akusherstvo.ru/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4523709057,
+        "lat": 55.722265,
+        "lon": 37.7878083,
+        "tags": {
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4523715706,
+        "lat": 55.7247136,
+        "lon": 37.7825592,
+        "tags": {
+          "name": "Техно-Дизель",
+          "shop": "car_repair"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4523715728,
+        "lat": 55.7258511,
+        "lon": 37.7785091,
+        "tags": {
+          "name": "Столичный продукт",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4523719441,
+        "lat": 55.7268465,
+        "lon": 37.7794934,
+        "tags": {
+          "name": "Renault",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "car_repair"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4535364898,
+        "lat": 55.7153032,
+        "lon": 37.7975709,
+        "tags": {
+          "name": "Московский Пекарь",
+          "opening_hours": "Mo-Fr 07:00-20:00; Sa,Su 10:00-18:00",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4553913489,
+        "lat": 55.7218204,
+        "lon": 37.7794523,
+        "tags": {
+          "addr:housenumber": "6 с21",
+          "addr:street": "2-я Институтская улица",
+          "fixme": "resurvey",
+          "note": "перенес точку по адресу согласно адресному реестру, уточнить на местности",
+          "shop": "car_parts"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4597990706,
+        "lat": 55.7077348,
+        "lon": 37.7999814,
+        "tags": {
+          "payment:cash": "yes",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4616756089,
+        "lat": 55.711694,
+        "lon": 37.7951647,
+        "tags": {
+          "brand": "Магнит",
+          "brand:en": "Magnit",
+          "brand:ru": "Магнит",
+          "brand:wikidata": "Q940518",
+          "brand:wikipedia": "ru:Магнит (сеть магазинов)",
+          "contact:email": "info@magnit.ru",
+          "contact:facebook": "https://www.facebook.com/magnitretail",
+          "contact:ok": "https://ok.ru/magnitinfo",
+          "contact:phone": "+7 800 2009002",
+          "contact:twitter": "https://twitter.com/magnitretail",
+          "contact:vk": "https://vk.com/magnitretail",
+          "contact:website": "https://magnit.ru",
+          "contact:youtube": "https://www.youtube.com/channel/UCoWX1GhHlSJGwKpCEJitsoA",
+          "name": "Магнит",
+          "name:en": "Magnit",
+          "name:ru": "Магнит",
+          "opening_hours": "Mo-Su 08:00-23:00",
+          "operator": "АО \"Тандер\"",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4674839662,
+        "lat": 55.7081033,
+        "lon": 37.810859,
+        "tags": {
+          "shop": "car_repair"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4728576388,
+        "lat": 55.7180906,
+        "lon": 37.8069932,
+        "tags": {
+          "name": "Автосервис+шиномонтаж",
+          "service": "tyres",
+          "shop": "car_repair"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4728576389,
+        "lat": 55.7184706,
+        "lon": 37.8067373,
+        "tags": {
+          "name": "Эконом",
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4728576390,
+        "lat": 55.7192365,
+        "lon": 37.8046344,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4728586796,
+        "lat": 55.707962,
+        "lon": 37.7880963,
+        "tags": {
+          "name": "Диана",
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4744479124,
+        "lat": 55.7134676,
+        "lon": 37.7900059,
+        "tags": {
+          "craft": "photographer",
+          "name": "Срочное фото",
+          "name:en": "Express Photo",
+          "shop": "photo"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4780742422,
+        "lat": 55.7075385,
+        "lon": 37.8101629,
+        "tags": {
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4798918624,
+        "lat": 55.7212627,
+        "lon": 37.7878309,
+        "tags": {
+          "brand": "Чижик",
+          "brand:wikidata": "Q124171414",
+          "check_date": "2023-04-14",
+          "contact:email": "112@chizhik.club",
+          "contact:ok": "https://ok.ru/group/59102867030124",
+          "contact:phone": "+7 903 6628887",
+          "contact:telegram": "https://t.me/chizhikmagazin",
+          "contact:vk": "https://vk.com/chizhik.club",
+          "contact:website": "https://chizhik.club/",
+          "name": "Чижик",
+          "name:en": "Chizhick",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "supermarket",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4856083184,
+        "lat": 55.7097656,
+        "lon": 37.8033626,
+        "tags": {
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:ru": "Пятёрочка",
+          "brand:wikidata": "Q1768969",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "name:ru": "Пятёрочка",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4884436958,
+        "lat": 55.724358,
+        "lon": 37.7773958,
+        "tags": {
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "check_date": "2022-12-02",
+          "contact:email": "vopros@5ka.ru",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:instagram": "https://www.instagram.com/pyaterochka_official",
+          "contact:ok": "https://ok.ru/pyaterochka",
+          "contact:phone": "+7 800 5555505",
+          "contact:vk": "https://vk.com/club19098821",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "opening_hours": "08:00-23:00",
+          "shop": "supermarket",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4908646223,
+        "lat": 55.7214046,
+        "lon": 37.8143803,
+        "tags": {
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4908646224,
+        "lat": 55.7214574,
+        "lon": 37.8144326,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4908646226,
+        "lat": 55.7213298,
+        "lon": 37.8144756,
+        "tags": {
+          "shop": "shoes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4908681722,
+        "lat": 55.7214088,
+        "lon": 37.8145183,
+        "tags": {
+          "shop": "greengrocer"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4908684021,
+        "lat": 55.7214468,
+        "lon": 37.8143144,
+        "tags": {
+          "shop": "butcher"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4951103752,
+        "lat": 55.7181331,
+        "lon": 37.7918247,
+        "tags": {
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "greengrocer"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4951103753,
+        "lat": 55.7180918,
+        "lon": 37.7918068,
+        "tags": {
+          "opening_hours": "24/7",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4991731621,
+        "lat": 55.7145143,
+        "lon": 37.7910478,
+        "tags": {
+          "opening_hours": "24/7",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4993933425,
+        "lat": 55.7155535,
+        "lon": 37.791361,
+        "tags": {
+          "shop": "beauty"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4993933426,
+        "lat": 55.7156108,
+        "lon": 37.7913833,
+        "tags": {
+          "shop": "travel_agency"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5025649948,
+        "lat": 55.7252328,
+        "lon": 37.7859544,
+        "tags": {
+          "addr:city": "Москва",
+          "addr:housenumber": "2А",
+          "addr:street": "1-й Вешняковский проезд",
+          "name": "Флора Лэнд",
+          "opening_hours": "Mo-Su 08:00-20:00",
+          "operator": "ООО \"Флора Лэнд\"",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5066592538,
+        "lat": 55.7076392,
+        "lon": 37.8097792,
+        "tags": {
+          "addr:city": "Москва",
+          "addr:housenumber": "14/13",
+          "addr:street": "Ферганская улица",
+          "shop": "car_parts"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5066592539,
+        "lat": 55.7076014,
+        "lon": 37.8097376,
+        "tags": {
+          "addr:city": "Москва",
+          "addr:housenumber": "14/13",
+          "addr:street": "Ферганская улица",
+          "name": "Типографофф",
+          "shop": "copyshop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5116179523,
+        "lat": 55.7166474,
+        "lon": 37.7923817,
+        "tags": {
+          "shop": "copyshop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5150544322,
+        "lat": 55.710773,
+        "lon": 37.8122228,
+        "tags": {
+          "alt_name": "Перекрёсток",
+          "brand": "Перекрёсток",
+          "brand:en": "Perekryostok",
+          "brand:ru": "Перекрёсток",
+          "brand:wikidata": "Q1684639",
+          "brand:wikipedia": "en:Perekrestok (supermarket chain)",
+          "contact:facebook": "https://www.facebook.com/perekrestok",
+          "contact:instagram": "http://instagram.com/perekrestok",
+          "contact:ok": "https://ok.ru/perekrestok.shop",
+          "contact:phone": "+7 495 6628888",
+          "contact:twitter": "https://twitter.com/perekrestok",
+          "contact:vk": "https://vk.com/perekrestok_shop",
+          "contact:website": "https://www.perekrestok.ru",
+          "contact:youtube": "https://www.youtube.com/channel/UCY9Nwfy_8drHqif0iryQ7Vw",
+          "name": "Перекрёсток",
+          "name:en": "Perekrestok",
+          "opening_hours": "24/7",
+          "operator": "Торговый дом \"ПЕРЕКРЕСТОК\"",
+          "shop": "supermarket",
+          "website": "https://www.perekrestok.ru"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5209083804,
+        "lat": 55.7210273,
+        "lon": 37.7882879,
+        "tags": {
+          "shop": "pet"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5209083805,
+        "lat": 55.720979,
+        "lon": 37.7883603,
+        "tags": {
+          "name": "Мёд",
+          "shop": "honey"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5209087695,
+        "lat": 55.7206164,
+        "lon": 37.7870299,
+        "tags": {
+          "description": "Одежда и обувь",
+          "name": "Универмаг №1",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5209087697,
+        "lat": 55.7207932,
+        "lon": 37.7875878,
+        "tags": {
+          "shop": "optician"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5209087698,
+        "lat": 55.7207176,
+        "lon": 37.7875073,
+        "tags": {
+          "opening_hours": "24/7",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5209099112,
+        "lat": 55.7200748,
+        "lon": 37.7853669,
+        "tags": {
+          "name": "Живое пиво",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5209099113,
+        "lat": 55.7199849,
+        "lon": 37.7854635,
+        "tags": {
+          "name": "Тиамо",
+          "opening_hours": "24/7",
+          "shop": "erotic"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5346236321,
+        "lat": 55.7285158,
+        "lon": 37.7760579,
+        "tags": {
+          "addr:housenumber": "53",
+          "addr:street": "Зарайская улица",
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "contact:email": "vopros@5ka.ru",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:instagram": "https://www.instagram.com/pyaterochka_official",
+          "contact:ok": "https://ok.ru/pyaterochka",
+          "contact:phone": "+7 800 5555505",
+          "contact:vk": "https://vk.com/club19098821",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5761792400,
+        "lat": 55.7080762,
+        "lon": 37.8006383,
+        "tags": {
+          "contact:email": "zakaz@euro-diski.ru",
+          "contact:phone": "+7 495 3745959",
+          "contact:website": "https://euro-diski.ru/",
+          "description": "Автомобильные диски и шинышиномонтаж интернет-магазин автозапчасти и автотовары О месте: вулканизация, хранение шин, оплата картой, предварительная запись, грузовой, офис/склад, шиномонтаж, оптовые продажи, балансировка,",
+          "name": "Евро-Диски",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "payment:cards": "yes",
+          "payment:cash": "yes",
+          "shop": "tyres"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5763611819,
+        "lat": 55.7178288,
+        "lon": 37.7846298,
+        "tags": {
+          "brand": "Fix Price",
+          "brand:wikidata": "Q4038791",
+          "brand:wikipedia": "ru:Fix Price (сеть магазинов)",
+          "check_date": "2024-09-22",
+          "contact:facebook": "https://www.facebook.com/fixprice.russia",
+          "contact:instagram": "https://www.instagram.com/fixprice.russia",
+          "contact:ok": "https://ok.ru/fixprice",
+          "contact:phone": "+7 499 0093515",
+          "contact:twitter": "https://twitter.com/fix_price",
+          "contact:vk": "https://vk.com/fix_price",
+          "contact:website": "https://fix-price.com/",
+          "contact:youtube": "https://www.youtube.com/user/fixprice36",
+          "name": "Fix Price",
+          "name:en": "Fix Price",
+          "opening_hours": "09:00-22:00",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "shop": "variety_store",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5825840857,
+        "lat": 55.712309,
+        "lon": 37.777346,
+        "tags": {
+          "check_date": "2022-11-12",
+          "name:signed": "no",
+          "shop": "newsagent"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5825871953,
+        "lat": 55.717387,
+        "lon": 37.79354,
+        "tags": {
+          "opening_hours": "Mo-Su 07:00-20:00",
+          "shop": "newsagent"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5844705800,
+        "lat": 55.7178442,
+        "lon": 37.7933366,
+        "tags": {
+          "brand": "ВкусВилл",
+          "brand:wikidata": "Q57271676",
+          "contact:email": "info@izbenka.msk.ru",
+          "contact:facebook": "https://www.facebook.com/vkusvill.ru",
+          "contact:instagram": "https://www.instagram.com/vkusvill_ru/",
+          "contact:phone": "+7 495 6638602",
+          "contact:telegram": "https://telegram.me/vkusvillbot",
+          "contact:twitter": "https://twitter.com/we_are_vkusvill",
+          "contact:vk": "https://vk.com/vkusvill_ru",
+          "contact:website": "https://vkusvill.ru",
+          "name": "ВкусВилл",
+          "name:ru": "ВкусВилл",
+          "opening_hours": "Mo-Su 08:00-22:00",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5896154086,
+        "lat": 55.7178433,
+        "lon": 37.7850336,
+        "tags": {
+          "name": "Автодок",
+          "shop": "car_parts"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6046730443,
+        "lat": 55.7173429,
+        "lon": 37.7900111,
+        "tags": {
+          "contact:email": "info@orteka.ru",
+          "contact:facebook": "https://www.facebook.com/orteka.rus",
+          "contact:instagram": "https://www.instagram.com/orteka_rus/",
+          "contact:phone": "+7 800 3333112",
+          "contact:vk": "https://vk.com/orteka_ru",
+          "contact:website": "https://orteka.ru/salon/orteka-ryazanskiy-prospekt.php",
+          "name": "Ортека",
+          "opening_hours": "Mo-Su 09:00-22:00",
+          "operator": "НИКАМЕД",
+          "shop": "medical_supply"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6071508021,
+        "lat": 55.7151869,
+        "lon": 37.7778874,
+        "tags": {
+          "name": "Гор",
+          "shop": "frame"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6147962489,
+        "lat": 55.709529,
+        "lon": 37.8041655,
+        "tags": {
+          "brand": "Ашан",
+          "brand:en": "Auchan",
+          "brand:ru": "Ашан",
+          "brand:wikidata": "Q110053013",
+          "name": "Ашан",
+          "name:en": "Auchan",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6180532685,
+        "lat": 55.715931,
+        "lon": 37.7977334,
+        "tags": {
+          "brand": "Бетховен",
+          "brand:wikidata": "Q62390798",
+          "check_date": "2023-01-27",
+          "contact:email": "info@bethowen.ru",
+          "contact:phone": "+7 495 1202211",
+          "contact:website": "https://www.bethowen.ru/iwaf-captcha",
+          "name": "Бетховен",
+          "name:ru": "Бетховен",
+          "opening_hours": "10:00-22:00",
+          "shop": "pet"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6225877686,
+        "lat": 55.7138836,
+        "lon": 37.790955,
+        "tags": {
+          "brand": "ВкусВилл",
+          "brand:wikidata": "Q57271676",
+          "contact:email": "info@izbenka.msk.ru",
+          "contact:facebook": "https://www.facebook.com/vkusvill.ru",
+          "contact:instagram": "https://www.instagram.com/vkusvill_ru/",
+          "contact:phone": "+7 495 6638602",
+          "contact:telegram": "https://telegram.me/vkusvillbot",
+          "contact:twitter": "https://twitter.com/we_are_vkusvill",
+          "contact:vk": "https://vk.com/vkusvill_ru",
+          "contact:website": "https://vkusvill.ru",
+          "name": "ВкусВилл",
+          "name:en": "VkusVill",
+          "name:ru": "ВкусВилл",
+          "opening_hours": "Mo-Su 09:00-22:00",
+          "shop": "convenience",
+          "website": "https://vkusvill.ru"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6247961448,
+        "lat": 55.7218171,
+        "lon": 37.7858475,
+        "tags": {
+          "male": "yes",
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6267807585,
+        "lat": 55.717413,
+        "lon": 37.7889579,
+        "tags": {
+          "check_date": "2024-09-22",
+          "contact:email": "ryazansky_pr@komus.net",
+          "contact:phone": "+7 495 2582588;+7 495 3780701",
+          "contact:website": "https://www.komus.ru/",
+          "name": "Комус",
+          "name:ru": "Комус",
+          "opening_hours": "Mo-Su 10:00-20:00",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "shop": "stationery",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6415850524,
+        "lat": 55.7158733,
+        "lon": 37.7931581,
+        "tags": {
+          "brand": "Суши Wok",
+          "check_date:opening_hours": "2022-04-14",
+          "contact:facebook": "https://www.facebook.com/sushiwokofficial",
+          "contact:instagram": "https://www.instagram.com/sushi_wok",
+          "contact:ok": "https://ok.ru/group/53844357873904",
+          "contact:phone": "+7 499 7544444",
+          "contact:twitter": "https://twitter.com/WokSushi",
+          "contact:vk": "https://vk.com/woksushi",
+          "contact:website": "https://sushiwok.ru",
+          "delivery": "yes",
+          "name": "Суши Wok",
+          "name:ru": "Суши Wok",
+          "opening_hours": "Mo-Su 10:00-23:00",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6419193525,
+        "lat": 55.7132225,
+        "lon": 37.7819557,
+        "tags": {
+          "addr:city": "Москва",
+          "addr:housenumber": "9 к2",
+          "addr:postcode": "109377",
+          "addr:street": "Зеленодольская улица",
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:ru": "Пятёрочка",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "check_date": "2022-10-28",
+          "contact:email": "vopros@5ka.ru",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:instagram": "https://www.instagram.com/pyaterochka_official",
+          "contact:ok": "https://ok.ru/pyaterochka",
+          "contact:phone": "+7 800 5555505",
+          "contact:vk": "https://vk.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "name:ru": "Пятёрочка",
+          "opening_hours": "10:00-21:30",
+          "payment:cards": "yes",
+          "payment:cash": "yes",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6503277799,
+        "lat": 55.7174643,
+        "lon": 37.7937107,
+        "tags": {
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6505633028,
+        "lat": 55.71753,
+        "lon": 37.7934236,
+        "tags": {
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6505633029,
+        "lat": 55.7173144,
+        "lon": 37.7901632,
+        "tags": {
+          "name": "Hairshop",
+          "shop": "beauty"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6520878906,
+        "lat": 55.7173846,
+        "lon": 37.7890246,
+        "tags": {
+          "second_hand": "only",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6520878907,
+        "lat": 55.7173129,
+        "lon": 37.7890286,
+        "tags": {
+          "shop": "beauty"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6528003645,
+        "lat": 55.7175181,
+        "lon": 37.7935316,
+        "tags": {
+          "brand": "МТС",
+          "brand:en": "MTS",
+          "brand:wikidata": "Q1368919",
+          "brand:wikipedia": "ru:МТС (компания)",
+          "contact:facebook": "https://www.facebook.com/mts",
+          "contact:ok": "https://ok.ru/mts",
+          "contact:phone": "+7 800 2500890",
+          "contact:twitter": "https://twitter.com/ru_mts",
+          "contact:vk": "https://vk.com/mts",
+          "contact:website": "https://moskva.mts.ru/personal/podderzhka/zoni-obsluzhivaniya/offices/C005",
+          "name": "МТС",
+          "name:en": "MTS",
+          "name:ru": "МТС",
+          "office": "telecommunication",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "mobile_phone"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6528003646,
+        "lat": 55.7175425,
+        "lon": 37.7936742,
+        "tags": {
+          "brand": "T2",
+          "brand:wikidata": "Q4050799",
+          "brand:wikipedia": "ru:T2 (оператор сотовой связи)",
+          "contact:ok": "https://ok.ru/group/54092282068992",
+          "contact:telegram": "https://t.me/t2russia",
+          "contact:vk": "https://vk.com/t2russia",
+          "contact:website": "https://t2.ru",
+          "contact:youtube": "https://www.youtube.com/channel/UCTmVNtOoQAmgIGIL6pULmgA",
+          "name": "T2",
+          "name:en": "T2",
+          "office": "telecommunication",
+          "shop": "mobile_phone"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6528003647,
+        "lat": 55.7175478,
+        "lon": 37.7940202,
+        "tags": {
+          "shop": "greengrocer"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6528003648,
+        "lat": 55.7175841,
+        "lon": 37.7940577,
+        "tags": {
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6528003649,
+        "lat": 55.7176196,
+        "lon": 37.7940966,
+        "tags": {
+          "brand": "МегаФон",
+          "brand:wikidata": "Q1720713",
+          "brand:wikipedia": "ru:Мегафон (компания)",
+          "contact:facebook": "https://www.facebook.com/MegaFon.ru",
+          "contact:habrahabr": "https://habrahabr.ru/company/megafon",
+          "contact:ok": "https://ok.ru/megafon",
+          "contact:phone": "+7 800 5500500",
+          "contact:twitter": "https://twitter.com/megafonru",
+          "contact:vk": "https://vk.com/megafon",
+          "contact:website": "https://megafon.ru",
+          "contact:youtube": "https://www.youtube.com/user/MegaFonTV",
+          "name": "МегаФон",
+          "name:en": "MegaFon",
+          "name:ru": "МегаФон",
+          "office": "telecommunication",
+          "shop": "mobile_phone"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6528003650,
+        "lat": 55.7178867,
+        "lon": 37.7933084,
+        "tags": {
+          "contact:email": "info@ligastavok.ru",
+          "contact:phone": "+7 800 5554455",
+          "contact:website": "https://www.ligastavok.ru/",
+          "name": "Лига Ставок",
+          "opening_hours": "24/7",
+          "operator": "Первая международная букмекерская компания",
+          "shop": "bookmaker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6528684789,
+        "lat": 55.7191458,
+        "lon": 37.7791935,
+        "tags": {
+          "name": "Autodoc",
+          "shop": "car_parts"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6561562029,
+        "lat": 55.7176845,
+        "lon": 37.7942468,
+        "tags": {
+          "name": "Минимаркет",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6561562030,
+        "lat": 55.7176291,
+        "lon": 37.793108,
+        "tags": {
+          "contact:phone": "+7 926 9007565",
+          "contact:website": "https://cash4gold.ru",
+          "name": "Cash4Gold",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "pawnbroker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6561562031,
+        "lat": 55.7178219,
+        "lon": 37.7917041,
+        "tags": {
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6948386455,
+        "lat": 55.7073573,
+        "lon": 37.7816838,
+        "tags": {
+          "addr:housenumber": "1/26 к1",
+          "addr:postcode": "109378",
+          "addr:street": "Есенинский бульвар",
+          "brand": "Лента",
+          "brand:en": "Lenta",
+          "brand:wikidata": "Q4258608",
+          "brand:wikipedia": "ru:Лента (сеть магазинов)",
+          "check_date:opening_hours": "2022-12-05",
+          "contact:email": "info@lenta.com",
+          "contact:facebook": "https://www.facebook.com/lentacom",
+          "contact:instagram": "https://www.instagram.com/lenta_com",
+          "contact:ok": "https://ok.ru/group/53286834208943",
+          "contact:vk": "https://vk.com/lentacom",
+          "delivery": "no",
+          "internet_access": "no",
+          "name": "Лента",
+          "name:en": "Lenta",
+          "opening_hours": "Mo-Su 08:00-23:00",
+          "operator": "ООО \"Лента\"",
+          "phone": "+7 800 7004111",
+          "shop": "supermarket",
+          "toilets": "no",
+          "website": "https://www.lenta.com",
+          "wheelchair": "yes",
+          "wheelchair:description:ru": "данные Ленты"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7130654307,
+        "lat": 55.7169513,
+        "lon": 37.8127701,
+        "tags": {
+          "check_date": "2025-07-15",
+          "name": "Интим",
+          "shop": "erotic"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7130654308,
+        "lat": 55.7171432,
+        "lon": 37.8123624,
+        "tags": {
+          "name": "Смешные цены №1",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7162191489,
+        "lat": 55.7171871,
+        "lon": 37.8121808,
+        "tags": {
+          "check_date": "2025-07-15",
+          "name": "Пятёрочка",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7177798221,
+        "lat": 55.7177133,
+        "lon": 37.7927484,
+        "tags": {
+          "shop": "photo"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7177813622,
+        "lat": 55.7177016,
+        "lon": 37.7926155,
+        "tags": {
+          "brand": "Смешные цены",
+          "contact:website": "https://smeshnie-ceny.ru",
+          "name": "Смешные цены",
+          "name:ru": "Смешные цены",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7177813623,
+        "lat": 55.7178091,
+        "lon": 37.7918006,
+        "tags": {
+          "name": "Займы",
+          "shop": "money_lender"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7177816106,
+        "lat": 55.7176118,
+        "lon": 37.7930993,
+        "tags": {
+          "brand": "Мясницкий ряд",
+          "contact:email": "info2@kolbasa.ru",
+          "contact:facebook": "https://www.facebook.com/kolbasaMR",
+          "contact:phone": "+7 495 9811719",
+          "contact:vk": "https://vk.com/kolbasamr",
+          "contact:website": "http://kolbasa.ru",
+          "name": "Мясницкий ряд",
+          "name:ru": "Мясницкий ряд",
+          "shop": "butcher"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7221169257,
+        "lat": 55.7189762,
+        "lon": 37.776795,
+        "tags": {
+          "service": "parts",
+          "shop": "car_repair"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7228749863,
+        "lat": 55.7169767,
+        "lon": 37.793939,
+        "tags": {
+          "inscription": "База Цветы 24",
+          "opening_hours": "24/7",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7294335712,
+        "lat": 55.7173718,
+        "lon": 37.7946357,
+        "tags": {
+          "name": "Захро",
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7335105842,
+        "lat": 55.7182482,
+        "lon": 37.7838746,
+        "tags": {
+          "brand": "Перекрёсток",
+          "brand:en": "Perekryostok",
+          "brand:wikidata": "Q1684639",
+          "brand:wikipedia": "en:Perekrestok (supermarket chain)",
+          "name": "Перекрёсток",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7335105843,
+        "lat": 55.7180697,
+        "lon": 37.784144,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7335105844,
+        "lat": 55.7180717,
+        "lon": 37.7840014,
+        "tags": {
+          "shop": "dry_cleaning"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7335105845,
+        "lat": 55.7180548,
+        "lon": 37.7838834,
+        "tags": {
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7335105846,
+        "lat": 55.718029,
+        "lon": 37.783776,
+        "tags": {
+          "shop": "shoes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7335105847,
+        "lat": 55.71803,
+        "lon": 37.7836615,
+        "tags": {
+          "shop": "musical_instrument"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7335105848,
+        "lat": 55.7181262,
+        "lon": 37.7836844,
+        "tags": {
+          "shop": "hardware"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7335105849,
+        "lat": 55.7182086,
+        "lon": 37.7837196,
+        "tags": {
+          "shop": "perfumery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7430456340,
+        "lat": 55.7194633,
+        "lon": 37.7773552,
+        "tags": {
+          "addr:city": "Москва",
+          "addr:housenumber": "26 к2",
+          "addr:street": "Рязанский проспект",
+          "contact:email": "shop77112@koleso.ru",
+          "contact:phone": "+7 495 5440202;+7 499 1711693;+7 800 1006878",
+          "contact:vk": "https://vk.com/kolesoru",
+          "contact:website": "https://koleso.ru/shops/ryazanskiy-pr-t-d-26-korp-2-azs-rn/",
+          "name": "Колесо.ру",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "operator": "САМ-МБ",
+          "shop": "car_parts"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7605849850,
+        "lat": 55.7108649,
+        "lon": 37.8123933,
+        "tags": {
+          "brand": "Детский мир",
+          "brand:en": "Detskiy Mir",
+          "brand:wikidata": "Q16643324",
+          "brand:wikipedia": "ru:Детский мир (сеть магазинов)",
+          "clothes": "children",
+          "contact:email": "shop@detmir.ru",
+          "contact:facebook": "https://www.facebook.com/detmir/",
+          "contact:phone": "+7 800 2500000",
+          "contact:vk": "https://vk.com/detmir",
+          "contact:website": "https://www.detmir.ru/",
+          "name": "Детский мир",
+          "name:en": "Detskiy Mir",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "operator": "ДЕТСКИЙ мир",
+          "shop": "baby_goods"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7606020295,
+        "lat": 55.7108966,
+        "lon": 37.8123987,
+        "tags": {
+          "contact:email": "nnov.bogat@yandex.ru",
+          "contact:instagram": "https://instagram.com/m.e.d.i.k.a.m",
+          "contact:phone": "+7 901 7039383;+7 977 1044114",
+          "name": "Медикам",
+          "opening_hours": "Mo-Su 10:00-21:00",
+          "operator": "ИП Смирнова О.И.",
+          "shop": "shoes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7831788475,
+        "lat": 55.7151032,
+        "lon": 37.7964449,
+        "tags": {
+          "brand": "Магнит",
+          "brand:en": "Magnit",
+          "brand:ru": "Магнит",
+          "brand:wikidata": "Q940518",
+          "brand:wikipedia": "ru:Магнит (сеть магазинов)",
+          "contact:email": "info@magnit.ru",
+          "contact:facebook": "https://www.facebook.com/magnitretail",
+          "contact:ok": "https://ok.ru/magnitinfo",
+          "contact:phone": "+7 800 2009002",
+          "contact:twitter": "https://twitter.com/magnitretail",
+          "contact:vk": "https://vk.com/magnitretail",
+          "contact:website": "https://magnit.ru",
+          "contact:youtube": "https://www.youtube.com/channel/UCoWX1GhHlSJGwKpCEJitsoA",
+          "name": "Магнит",
+          "name:en": "Magnit",
+          "name:ru": "Магнит",
+          "opening_hours": "24/7",
+          "operator": "АО \"Тандер\"",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7831814495,
+        "lat": 55.7221842,
+        "lon": 37.7961928,
+        "tags": {
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7858953738,
+        "lat": 55.7181737,
+        "lon": 37.7780098,
+        "tags": {
+          "shop": "religion"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7996823985,
+        "lat": 55.7228562,
+        "lon": 37.8103154,
+        "tags": {
+          "brand": "Магнит",
+          "brand:wikidata": "Q940518",
+          "brand:wikipedia": "ru:Магнит (сеть магазинов)",
+          "contact:email": "info@magnit.ru",
+          "contact:facebook": "https://www.facebook.com/magnitretail",
+          "contact:ok": "https://ok.ru/magnitinfo",
+          "contact:phone": "+7 800 2009002",
+          "contact:twitter": "https://twitter.com/magnitretail",
+          "contact:vk": "https://vk.com/magnitretail",
+          "contact:website": "https://magnit.ru",
+          "contact:youtube": "https://www.youtube.com/channel/UCoWX1GhHlSJGwKpCEJitsoA",
+          "name": "Магнит",
+          "name:en": "Magnit",
+          "operator": "АО \"Тандер\"",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8039663898,
+        "lat": 55.7181378,
+        "lon": 37.7842368,
+        "tags": {
+          "check_date": "2023-04-14",
+          "contact:phone": "+7 495 7802002",
+          "contact:website": "https://www.citilink.ru",
+          "name": "Ситилинк",
+          "name:ru": "Ситилинк",
+          "opening_hours": "Mo-Su 10:00-21:00",
+          "shop": "electronics"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8154429323,
+        "lat": 55.7156894,
+        "lon": 37.7975956,
+        "tags": {
+          "contact:phone": "+7 903 2540928",
+          "contact:website": "https://lazurit.com/",
+          "name": "Lazurit",
+          "opening_hours": "Mo-Su 10:00-21:00",
+          "shop": "furniture"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8194580502,
+        "lat": 55.7210527,
+        "lon": 37.7857885,
+        "tags": {
+          "shop": "pet"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8195216882,
+        "lat": 55.7226942,
+        "lon": 37.7822243,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8195222517,
+        "lat": 55.722043,
+        "lon": 37.7841282,
+        "tags": {
+          "name": "Авокадо",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8198510451,
+        "lat": 55.7235689,
+        "lon": 37.7840488,
+        "tags": {
+          "brand": "Магнит",
+          "brand:en": "Magnit",
+          "brand:ru": "Магнит",
+          "brand:wikidata": "Q940518",
+          "brand:wikipedia": "ru:Магнит (сеть магазинов)",
+          "contact:email": "info@magnit.ru",
+          "contact:facebook": "https://www.facebook.com/magnitretail",
+          "contact:ok": "https://ok.ru/magnitinfo",
+          "contact:phone": "+7 800 2009002",
+          "contact:twitter": "https://twitter.com/magnitretail",
+          "contact:vk": "https://vk.com/magnitretail",
+          "contact:website": "https://magnit.ru",
+          "contact:youtube": "https://www.youtube.com/channel/UCoWX1GhHlSJGwKpCEJitsoA",
+          "name": "Магнит",
+          "name:en": "Magnit",
+          "name:ru": "Магнит",
+          "opening_hours": "24/7",
+          "operator": "АО \"Тандер\"",
+          "shop": "supermarket",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8198510452,
+        "lat": 55.7234836,
+        "lon": 37.7842152,
+        "tags": {
+          "name": "Крошка",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8222687710,
+        "lat": 55.7247592,
+        "lon": 37.7818054,
+        "tags": {
+          "level": "4",
+          "name": "Фирменный магазин \"Московский Пекарь\"",
+          "opening_hours": "Mo-Fr 10:00-16:00",
+          "shop": "bakery",
+          "start_date": "1996"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8319238745,
+        "lat": 55.7242361,
+        "lon": 37.7818587,
+        "tags": {
+          "level": "-1",
+          "shop": "car_parts"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8319247387,
+        "lat": 55.7243536,
+        "lon": 37.7774673,
+        "tags": {
+          "name": "FivePost",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8319286545,
+        "lat": 55.7243083,
+        "lon": 37.7770838,
+        "tags": {
+          "building": "kiosk",
+          "shop": "newsagent"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8635426726,
+        "lat": 55.7178379,
+        "lon": 37.784788,
+        "tags": {
+          "contact:phone": "+7 985 8011441",
+          "contact:vk": "https://vk.com/kiberoom_ryz",
+          "name": "Киберейд",
+          "opening_hours": "24/7",
+          "operator": "Киберейд",
+          "shop": "games"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8752581966,
+        "lat": 55.708288,
+        "lon": 37.806789,
+        "tags": {
+          "contact:email": "7550364@mail.ru",
+          "contact:phone": "+7 800 5110805;+7 915 2844140;+7 916 9239998",
+          "contact:website": "https://glanz.pro/",
+          "name": "Glanz",
+          "opening_hours": "Mo-Su 10:00-20:00",
+          "shop": "car_repair"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8752588971,
+        "lat": 55.7165703,
+        "lon": 37.7922124,
+        "tags": {
+          "contact:email": "info@bistrodengi.ru",
+          "contact:phone": "+7 800 7004344",
+          "contact:website": "https://bistrodengi.ru/",
+          "name": "Быстроденьги",
+          "opening_hours": "Mo-Fr 09:00-20:00;Sa-Su 10:00-20:00",
+          "shop": "money_lender"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8839185348,
+        "lat": 55.7117353,
+        "lon": 37.7951976,
+        "tags": {
+          "contact:email": "in208@tomail.ru",
+          "contact:phone": "+7 499 7849389;+7 800 2504949;+7 963 6981086",
+          "contact:website": "https://bi-bi.ru/",
+          "name": "Би-Би",
+          "opening_hours": "Mo-Su 08:00-23:00",
+          "shop": "car_parts"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8895655004,
+        "lat": 55.7170711,
+        "lon": 37.7932316,
+        "tags": {
+          "inscription": "База Цветов 24",
+          "opening_hours": "24/7",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8895655005,
+        "lat": 55.7170915,
+        "lon": 37.7930707,
+        "tags": {
+          "craft": "electronics_repair",
+          "inscription": "Ремонт Скупка Залог Ювелир Золото",
+          "shop": "pawnbroker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8942627150,
+        "lat": 55.7170424,
+        "lon": 37.7928655,
+        "tags": {
+          "name": "ГорТабак",
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8942627151,
+        "lat": 55.7170099,
+        "lon": 37.7930935,
+        "tags": {
+          "name": "Столото",
+          "shop": "bookmaker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8942627152,
+        "lat": 55.7169979,
+        "lon": 37.7931538,
+        "tags": {
+          "name": "Балтбет",
+          "shop": "bookmaker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8942627156,
+        "lat": 55.7166028,
+        "lon": 37.7936782,
+        "tags": {
+          "name": "Победа Золото Дисконт",
+          "shop": "second_hand"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9011010766,
+        "lat": 55.7116461,
+        "lon": 37.7952874,
+        "tags": {
+          "brand": "Fix Price",
+          "brand:wikidata": "Q4038791",
+          "brand:wikipedia": "ru:Fix Price (сеть магазинов)",
+          "contact:facebook": "https://www.facebook.com/fixprice.russia",
+          "contact:instagram": "https://www.instagram.com/fixprice.russia",
+          "contact:ok": "https://ok.ru/fixprice",
+          "contact:phone": "+7 499 0093515",
+          "contact:twitter": "https://twitter.com/fix_price",
+          "contact:vk": "https://vk.com/fix_price",
+          "contact:website": "https://fix-price.com/",
+          "contact:youtube": "https://www.youtube.com/user/fixprice36",
+          "name": "Fix Price",
+          "name:be": "Фікс Прайс",
+          "name:be-Latn": "Fiks Prajs",
+          "name:en": "Fix Price",
+          "name:ru": "Фикс Прайс",
+          "name:uk": "Фікс Прайс",
+          "opening_hours": "Mo-Su 09:00-21:30",
+          "shop": "variety_store"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9076606737,
+        "lat": 55.718878,
+        "lon": 37.805495,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9076606899,
+        "lat": 55.7132523,
+        "lon": 37.7800056,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "check_date": "2022-11-12",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9076607324,
+        "lat": 55.7178182,
+        "lon": 37.7853245,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9076609582,
+        "lat": 55.7094626,
+        "lon": 37.8067286,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9076612282,
+        "lat": 55.7229032,
+        "lon": 37.8101168,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "name:en": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9076612582,
+        "lat": 55.7151168,
+        "lon": 37.7974346,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "check_date:opening_hours": "2023-04-11",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9076614697,
+        "lat": 55.715189,
+        "lon": 37.8102471,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "check_date": "2025-07-15",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9232271317,
+        "lat": 55.7160481,
+        "lon": 37.7866576,
+        "tags": {
+          "email": "info@milarky.ru",
+          "internet_access": "wlan",
+          "name": "Миларки.ру",
+          "name:en": "Milarky",
+          "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su 11:00-18:00",
+          "phone": "+74957446809",
+          "shop": "gift",
+          "website": "https://milarky.ru"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9523698618,
+        "lat": 55.7107828,
+        "lon": 37.8121414,
+        "tags": {
+          "email": "info@famil.ru",
+          "name": "Familia",
+          "name:ru": "Фамилия",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "phone": "+7-800-1003390",
+          "shop": "clothes",
+          "website": "https://www.famil.ru"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9668598447,
+        "lat": 55.7176113,
+        "lon": 37.7935574,
+        "tags": {
+          "name": "Jnicot.ru",
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9668598448,
+        "lat": 55.7158398,
+        "lon": 37.7932987,
+        "tags": {
+          "brand": "Wildberries",
+          "brand:wikidata": "Q24933714",
+          "brand:wikipedia": "ru:Wildberries",
+          "contact:email": "sales@wildberries.ru",
+          "contact:facebook": "https://www.facebook.com/wbbot",
+          "contact:instagram": "https://www.instagram.com/wildberriesru",
+          "contact:odnoklassniki": "http://www.odnoklassniki.ru/wildberries",
+          "contact:ok": "https://ok.ru/wildberries",
+          "contact:phone": "+7 800 1007505",
+          "contact:telegram": "wbshop_bot",
+          "contact:twitter": "https://twitter.com/wildberries_ru",
+          "contact:viber": "wildberries",
+          "contact:vk": "https://vk.com/wbbot",
+          "contact:website": "https://www.wildberries.ru",
+          "contact:whatsapp": "+7 926 5373137",
+          "contact:youtube": "https://www.youtube.com/user/Wildberriesshop",
+          "name": "Wildberries",
+          "name:en": "Wildberries",
+          "name:ru": "Вайлдберриз",
+          "opening_hours": "PH,Mo-Su 10:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9668598449,
+        "lat": 55.7146122,
+        "lon": 37.7962947,
+        "tags": {
+          "brand": "Верный",
+          "brand:wikidata": "Q110037370",
+          "check_date": "2023-01-27",
+          "contact:email": "info@ivoin.ru",
+          "contact:phone": "+7 499 7550070",
+          "contact:website": "https://www.verno-info.ru",
+          "name": "Верный",
+          "opening_hours": "Mo-Su 08:00-23:00",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "supermarket",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9682911808,
+        "lat": 55.7146407,
+        "lon": 37.8084808,
+        "tags": {
+          "addr:city": "Москва",
+          "addr:housenumber": "97",
+          "addr:postcode": "109542",
+          "addr:street": "Рязанский проспект",
+          "brand": "Верный",
+          "brand:wikidata": "Q110037370",
+          "contact:email": "info@ivoin.ru",
+          "contact:website": "https://www.verno-info.ru",
+          "name": "Верный",
+          "opening_hours": "пн-пт 08-23",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "phone": "8 800 250-66-48",
+          "shop": "supermarket",
+          "website": "https://www.verno-info.ru"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9718274213,
+        "lat": 55.7216978,
+        "lon": 37.8132302,
+        "tags": {
+          "brand": "Билайн",
+          "brand:en": "Beeline",
+          "brand:ru": "Билайн",
+          "brand:wikidata": "Q402880",
+          "contact:email": "shop@beeline.ru",
+          "contact:phone": "+7 800 7000611",
+          "contact:website": "https://moskva.beeline.ru",
+          "name": "Билайн",
+          "name:en": "Beeline",
+          "name:ru": "Билайн",
+          "office": "telecommunication",
+          "opening_hours": "Mo-Su 09:00-20:00",
+          "shop": "mobile_phone"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9749097096,
+        "lat": 55.7158164,
+        "lon": 37.7876016,
+        "tags": {
+          "brand": "Ароматный мир",
+          "brand:wikidata": "Q109852336",
+          "contact:email": "info@amwine.ru",
+          "contact:phone": "+7 495 7775190-4011;88007777290",
+          "contact:website": "https://amwine.ru/",
+          "name": "Ароматный мир",
+          "name:ru": "Ароматный мир",
+          "opening_hours": "Mo-Sa 09:30-22:30; Su 10:00-22:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9755085665,
+        "lat": 55.7216585,
+        "lon": 37.8133374,
+        "tags": {
+          "brand": "Винлаб",
+          "brand:wikidata": "Q109907753",
+          "check_date:opening_hours": "2025-06-12",
+          "contact:email": "call@winelab.ru",
+          "contact:phone": "+7 800 3017755",
+          "contact:website": "https://www.winelab.ru/",
+          "name": "Винлаб",
+          "opening_hours": "Mo-Su 10:00-23:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9755085678,
+        "lat": 55.7172502,
+        "lon": 37.8106418,
+        "tags": {
+          "contact:email": "call@winelab.ru",
+          "contact:phone": "+7 800 3017755",
+          "contact:website": "https://www.winelab.ru/",
+          "name": "Винлаб",
+          "opening_hours": "Mo-Su 10:00-23:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9755090298,
+        "lat": 55.7207536,
+        "lon": 37.7877492,
+        "tags": {
+          "check_date": "2023-04-14",
+          "contact:email": "call@winelab.ru",
+          "contact:phone": "+7 800 3017755",
+          "contact:website": "https://www.winelab.ru/",
+          "name": "Винлаб",
+          "name:ru": "Винлаб",
+          "opening_hours": "Mo-Su 10:00-23:00",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "alcohol",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9801696102,
+        "lat": 55.7157333,
+        "lon": 37.7913299,
+        "tags": {
+          "check_date": "2023-04-07",
+          "contact:email": "rp@mgp.ru",
+          "contact:phone": "+7 495 2329977;+7 495 3782110;+7 495 5320282;+7 495 9563151;+7 926 5220085;+7 926 5220556",
+          "contact:website": "https://mgp.ru/",
+          "name": "Sunmar",
+          "opening_hours": "Mo-Fr 10:00-19:00;Sa 11:00-18:00",
+          "shop": "travel_agency"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9807095285,
+        "lat": 55.7148328,
+        "lon": 37.7866361,
+        "tags": {
+          "check_date": "2022-10-28",
+          "name": "Индейкин",
+          "opening_hours": "09:00-23:00",
+          "shop": "butcher"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9944296881,
+        "lat": 55.7158895,
+        "lon": 37.782939,
+        "tags": {
+          "check_date": "2022-11-12",
+          "contact:phone": "+7 800 3017755",
+          "contact:website": "https://www.winelab.ru/",
+          "name": "Винлаб",
+          "opening_hours": "Mo-Su 10:00-23:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9992592692,
+        "lat": 55.7083644,
+        "lon": 37.7833361,
+        "tags": {
+          "contact:email": "diana@dryclean.ru",
+          "contact:phone": "+7 800 2228226;+7 917 5243097",
+          "contact:website": "https://dryclean.ru/",
+          "name": "Диана",
+          "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-15:00",
+          "shop": "dry_cleaning"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9992625336,
+        "lat": 55.7136029,
+        "lon": 37.7942267,
+        "tags": {
+          "check_date": "2023-01-27",
+          "contact:email": "diana@dryclean.ru",
+          "contact:phone": "+7 800 2228226;+7 916 0396160",
+          "contact:website": "https://dryclean.ru/",
+          "name": "Диана",
+          "opening_hours": "Mo-Su 10:00-20:00",
+          "shop": "dry_cleaning",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10045191269,
+        "lat": 55.7178636,
+        "lon": 37.7853218,
+        "tags": {
+          "contact:email": "order@onlinetrade.ru",
+          "contact:phone": "+7 495 2259522",
+          "contact:website": "https://www.onlinetrade.ru/",
+          "name": "Онлайн Трейд",
+          "opening_hours": "Mo-Su 10:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10074604787,
+        "lat": 55.7079263,
+        "lon": 37.7880901,
+        "tags": {
+          "inscription": "Ткани",
+          "shop": "fabric"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10074604788,
+        "lat": 55.7079456,
+        "lon": 37.7879415,
+        "tags": {
+          "name": "ssk",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10101356925,
+        "lat": 55.7173046,
+        "lon": 37.7950265,
+        "tags": {
+          "check_date": "2022-10-14",
+          "name": "Lady sharm",
+          "opening_hours": "10:00-20:00",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10101356926,
+        "lat": 55.7173035,
+        "lon": 37.7953483,
+        "tags": {
+          "brand": "Petshop.ru",
+          "brand:wikidata": "Q109947790",
+          "check_date": "2022-10-14",
+          "name": "Зоотовары",
+          "opening_hours": "08:00-21:00",
+          "shop": "pet"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10101411668,
+        "lat": 55.7232746,
+        "lon": 37.8022127,
+        "tags": {
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "check_date": "2022-10-14",
+          "contact:email": "vopros@5ka.ru",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:ok": "https://ok.ru/pyaterochka",
+          "contact:phone": "+7 800 5555505",
+          "contact:vk": "https://vk.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "opening_hours": "08:00-23:00",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10134971897,
+        "lat": 55.7225226,
+        "lon": 37.7845198,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10134971993,
+        "lat": 55.7120888,
+        "lon": 37.7880415,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10135647937,
+        "lat": 55.7132016,
+        "lon": 37.779859,
+        "tags": {
+          "check_date": "2022-10-28",
+          "name": "Pipe",
+          "opening_hours": "08:00-23:00",
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10135647938,
+        "lat": 55.7131742,
+        "lon": 37.7797616,
+        "tags": {
+          "brand": "Четыре лапы",
+          "brand:wikidata": "Q62390783",
+          "check_date": "2022-10-28",
+          "contact:email": "welcome@4lapy.ru",
+          "contact:instagram": "https://www.instagram.com/4lapy.ru",
+          "contact:ok": "https://ok.ru/chetyre.lapy",
+          "contact:telegram": "https://t.me/zoo_4lapy",
+          "contact:vk": "https://vk.ru/4lapy_ru",
+          "contact:website": "https://4lapy.ru",
+          "name": "Четыре лапы",
+          "name:ru": "Четыре лапы",
+          "opening_hours": "10:00-22:00",
+          "shop": "pet"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10135653833,
+        "lat": 55.7132681,
+        "lon": 37.7801075,
+        "tags": {
+          "brand": "ВкусВилл",
+          "brand:wikidata": "Q57271676",
+          "check_date": "2022-10-28",
+          "contact:email": "info@izbenka.msk.ru",
+          "contact:facebook": "https://www.facebook.com/vkusvill.ru",
+          "contact:instagram": "https://www.instagram.com/vkusvill_ru",
+          "contact:telegram": "https://telegram.me/vkusvillbot",
+          "contact:twitter": "https://twitter.com/we_are_vkusvill",
+          "contact:vk": "https://vk.com/vkusvill_ru",
+          "contact:website": "https://vkusvill.ru",
+          "name": "ВкусВилл",
+          "name:ru": "ВкусВилл",
+          "opening_hours": "08:00-22:00",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10178896140,
+        "lat": 55.7122919,
+        "lon": 37.7787289,
+        "tags": {
+          "brand": "Смешные цены",
+          "check_date": "2022-11-12",
+          "name": "Смешные цены",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10186654817,
+        "lat": 55.719105,
+        "lon": 37.779027,
+        "tags": {
+          "contact:email": "112@chizhik.club",
+          "contact:phone": "+7 903 6628887",
+          "contact:website": "https://chizhik.club",
+          "name": "Чижик",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10209850878,
+        "lat": 55.7234199,
+        "lon": 37.778171,
+        "tags": {
+          "brand": "Ароматный мир",
+          "brand:wikidata": "Q109852336",
+          "check_date:opening_hours": "2025-01-24",
+          "contact:email": "info@amwine.ru",
+          "contact:phone": "+7 495 7775190-4076;88007777290",
+          "contact:website": "https://amwine.ru/",
+          "name": "Ароматный мир",
+          "name:ru": "Ароматный мир",
+          "opening_hours": "Mo-Sa 09:30-22:30; Su 10:00-22:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10233309266,
+        "lat": 55.7242132,
+        "lon": 37.7765066,
+        "tags": {
+          "brand": "Четыре лапы",
+          "brand:wikidata": "Q62390783",
+          "check_date": "2022-12-02",
+          "contact:email": "welcome@4lapy.ru",
+          "contact:instagram": "https://www.instagram.com/4lapy.ru",
+          "contact:ok": "https://ok.ru/chetyre.lapy",
+          "contact:telegram": "https://t.me/zoo_4lapy",
+          "contact:vk": "https://vk.ru/4lapy_ru",
+          "contact:website": "https://4lapy.ru",
+          "name": "Четыре лапы",
+          "name:ru": "Четыре лапы",
+          "shop": "pet"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10233309267,
+        "lat": 55.7241888,
+        "lon": 37.7765871,
+        "tags": {
+          "check_date": "2022-12-02",
+          "name": "Буханка",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10233309268,
+        "lat": 55.7240382,
+        "lon": 37.7770183,
+        "tags": {
+          "brand": "ВкусВилл",
+          "brand:wikidata": "Q57271676",
+          "check_date": "2022-12-02",
+          "contact:email": "info@izbenka.msk.ru",
+          "contact:facebook": "https://www.facebook.com/vkusvill.ru",
+          "contact:instagram": "https://www.instagram.com/vkusvill_ru",
+          "contact:telegram": "https://telegram.me/vkusvillbot",
+          "contact:twitter": "https://twitter.com/we_are_vkusvill",
+          "contact:vk": "https://vk.com/vkusvill_ru",
+          "contact:website": "https://vkusvill.ru",
+          "name": "ВкусВилл",
+          "name:ru": "ВкусВилл",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10233309269,
+        "lat": 55.7238626,
+        "lon": 37.7775506,
+        "tags": {
+          "check_date": "2022-12-02",
+          "name": "Мясоед",
+          "shop": "butcher"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10281368721,
+        "lat": 55.7141196,
+        "lon": 37.7904958,
+        "tags": {
+          "contact:email": "info@mbtmoscow.com",
+          "contact:phone": "+7 800 5116428;+7 967 1254026",
+          "contact:website": "https://www.moscvettorg.com/",
+          "name": "Мосцветторг",
+          "opening_hours": "Mo-Su 08:00-22:00",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10537833095,
+        "lat": 55.7132542,
+        "lon": 37.7820991,
+        "tags": {
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:ru": "Пятёрочка",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "contact:email": "vopros@5ka.ru",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:ok": "https://ok.ru/pyaterochka",
+          "contact:phone": "+7 800 5555505",
+          "contact:vk": "https://vk.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "name:ru": "Пятёрочка",
+          "opening_hours": "Mo-Su 08:00-23:00",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10575288855,
+        "lat": 55.7130846,
+        "lon": 37.7953868,
+        "tags": {
+          "brand": "Бристоль",
+          "contact:facebook": "https://www.facebook.com/bristolretail",
+          "contact:instagram": "https://www.instagram.com/bristol_retail",
+          "contact:phone": "+7 800 7071555",
+          "contact:vk": "https://vk.com/bristol_retail",
+          "contact:website": "https://bristol.ru",
+          "drink:beer": "bottled",
+          "drink:cider": "bottled",
+          "drink:cognac": "bottled",
+          "drink:soft_drink": "bottled",
+          "drink:sparkling_wine": "bottled",
+          "drink:vodka": "bottled",
+          "drink:whisky": "bottled",
+          "drink:wine": "bottled",
+          "name": "Бристоль",
+          "name:ru": "Бристоль",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10575288856,
+        "lat": 55.7135182,
+        "lon": 37.7959125,
+        "tags": {
+          "brand": "Ароматный мир",
+          "brand:wikidata": "Q109852336",
+          "contact:email": "info@amwine.ru",
+          "contact:facebook": "https://www.facebook.com/amwine.ru",
+          "contact:instagram": "https://www.instagram.com/amwine.ru",
+          "contact:phone": "+7 495 7775190-4740;88007777290",
+          "contact:telegram": "https://t.me/amwineru",
+          "contact:twitter": "https://twitter.com/amwineru",
+          "contact:vk": "https://vk.com/amwineru",
+          "contact:website": "https://amwine.ru/",
+          "drink:beer": "bottled",
+          "drink:cider": "bottled",
+          "drink:cognac": "bottled",
+          "drink:soft_drink": "bottled",
+          "drink:sparkling_wine": "bottled",
+          "drink:vodka": "bottled",
+          "drink:whisky": "bottled",
+          "drink:wine": "bottled",
+          "name": "Ароматный мир",
+          "name:ru": "Ароматный мир",
+          "opening_hours": "Mo-Sa 09:30-22:30; Su 10:00-22:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10575288857,
+        "lat": 55.7136792,
+        "lon": 37.7959084,
+        "tags": {
+          "brand": "Wildberries",
+          "brand:en": "Wildberries",
+          "brand:wikidata": "Q24933714",
+          "brand:wikipedia": "ru:Wildberries",
+          "contact:email": "sales@wildberries.ru",
+          "contact:facebook": "https://www.facebook.com/wbbot",
+          "contact:instagram": "https://www.instagram.com/wildberriesru",
+          "contact:odnoklassniki": "http://www.odnoklassniki.ru/wildberries",
+          "contact:ok": "https://ok.ru/wildberries",
+          "contact:phone": "+7 800 1007505",
+          "contact:telegram": "wbshop_bot",
+          "contact:twitter": "https://twitter.com/wildberries_ru",
+          "contact:viber": "wildberries",
+          "contact:vk": "https://vk.com/wbbot",
+          "contact:website": "https://www.wildberries.ru",
+          "contact:whatsapp": "+7 926 5373137",
+          "contact:youtube": "https://www.youtube.com/user/Wildberriesshop",
+          "name": "Wildberries",
+          "name:en": "Wildberries",
+          "name:ru": "Вайлдберриз",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10575288858,
+        "lat": 55.7144543,
+        "lon": 37.7973998,
+        "tags": {
+          "check_date": "2023-01-27",
+          "name": "Оптоцвет",
+          "opening_hours": "24/7",
+          "shop": "florist",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10575288859,
+        "lat": 55.7145789,
+        "lon": 37.7972844,
+        "tags": {
+          "brand": "ВкусВилл",
+          "brand:wikidata": "Q57271676",
+          "check_date": "2023-01-27",
+          "contact:email": "info@izbenka.msk.ru",
+          "contact:facebook": "https://www.facebook.com/vkusvill.ru",
+          "contact:instagram": "https://www.instagram.com/vkusvill_ru",
+          "contact:phone": "+7 495 6638602",
+          "contact:telegram": "https://telegram.me/vkusvillbot",
+          "contact:twitter": "https://twitter.com/we_are_vkusvill",
+          "contact:vk": "https://vk.com/vkusvill_ru",
+          "contact:website": "https://vkusvill.ru",
+          "name": "ВкусВилл",
+          "name:ru": "ВкусВилл",
+          "opening_hours": "08:00-22:00",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10586871533,
+        "lat": 55.7152364,
+        "lon": 37.7974774,
+        "tags": {
+          "brand": "Хозмаг",
+          "check_date": "2023-01-27",
+          "name": "Хоzмир",
+          "opening_hours": "09:00-21:00",
+          "shop": "hardware"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10586900406,
+        "lat": 55.7147074,
+        "lon": 37.7973145,
+        "tags": {
+          "brand": "Пив&ко",
+          "check_date": "2023-01-27",
+          "name": "Литра",
+          "opening_hours": "10:00-23:00",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "alcohol",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10586906985,
+        "lat": 55.7153354,
+        "lon": 37.7974829,
+        "tags": {
+          "brand": "Хозмаг",
+          "check_date": "2023-01-27",
+          "name": "Хозмаг",
+          "opening_hours": "09:00-21:00",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "hardware",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10586925685,
+        "lat": 55.7144601,
+        "lon": 37.7972384,
+        "tags": {
+          "check_date": "2023-01-27",
+          "name": "Все булочки тут",
+          "opening_hours": "Mo-Fr 07:00-20:00; Sa,Su 10:00-18:00",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10722897889,
+        "lat": 55.7160392,
+        "lon": 37.7932382,
+        "tags": {
+          "brand": "Копирка",
+          "check_date": "2023-03-24",
+          "contact:email": "253@kopirka.ru",
+          "contact:phone": "+7 495 6603649",
+          "contact:website": "https://kopirka.ru/offices/ryazanskiy-prospekt/",
+          "name": "Копирка",
+          "name:ru": "Копирка",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "copyshop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10722898490,
+        "lat": 55.7181219,
+        "lon": 37.7837822,
+        "tags": {
+          "contact:email": "support@betboom.ru",
+          "contact:phone": "+7 800 5054343",
+          "contact:website": "https://betboom.ru",
+          "name": "BetBoom",
+          "opening_hours": "24/7",
+          "shop": "bookmaker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10722898513,
+        "lat": 55.716175,
+        "lon": 37.813876,
+        "tags": {
+          "contact:email": "support@betboom.ru",
+          "contact:phone": "+7 800 5054343",
+          "contact:website": "https://betboom.ru",
+          "name": "BetBoom",
+          "opening_hours": "24/7",
+          "shop": "bookmaker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10759226758,
+        "lat": 55.7171022,
+        "lon": 37.7963096,
+        "tags": {
+          "contact:email": "client@tochka-lubvi.ru",
+          "contact:phone": "+7 800 4440439;+7 925 6599748",
+          "contact:website": "https://tochka-lubvi.ru/",
+          "name": "Точка любви",
+          "opening_hours": "24/7",
+          "shop": "erotic"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10759500061,
+        "lat": 55.7162283,
+        "lon": 37.7933294,
+        "tags": {
+          "brand": "У Палыча",
+          "check_date": "2023-03-24",
+          "contact:email": "com@palich.ru",
+          "contact:phone": "+7 800 3330163",
+          "contact:website": "https://palich.ru",
+          "name": "У Палыча",
+          "name:ru": "У Палыча",
+          "opening_hours": "09:00-21:00",
+          "shop": "convenience",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10759500062,
+        "lat": 55.7161016,
+        "lon": 37.7932682,
+        "tags": {
+          "check_date": "2023-03-24",
+          "name": "Белорусский",
+          "opening_hours": "09:00-21:00",
+          "shop": "butcher",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10759500064,
+        "lat": 55.7159766,
+        "lon": 37.7932079,
+        "tags": {
+          "check_date": "2023-03-24",
+          "name": "Останкино",
+          "opening_hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-20:00",
+          "shop": "butcher",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10759500065,
+        "lat": 55.7159028,
+        "lon": 37.7931723,
+        "tags": {
+          "check_date": "2023-03-24",
+          "name": "Папироска.рф",
+          "opening_hours": "10:00-22:00",
+          "shop": "tobacco",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10759500066,
+        "lat": 55.7146334,
+        "lon": 37.7913538,
+        "tags": {
+          "brand": "Мясницкий ряд",
+          "check_date": "2023-03-24",
+          "contact:email": "info2@kolbasa.ru",
+          "contact:facebook": "https://www.facebook.com/kolbasaMR",
+          "contact:phone": "+7 495 9811719",
+          "contact:vk": "https://vk.com/kolbasamr",
+          "contact:website": "http://kolbasa.ru",
+          "name": "Мясницкий ряд",
+          "name:ru": "Мясницкий ряд",
+          "opening_hours": "08:00-21:00",
+          "shop": "butcher"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10771184792,
+        "lat": 55.710993,
+        "lon": 37.812488,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10793343419,
+        "lat": 55.7158907,
+        "lon": 37.7922161,
+        "tags": {
+          "check_date": "2023-04-07",
+          "name": "Пресса",
+          "name:ru": "Пресса",
+          "opening_hours": "Mo-Fr 07:00-12:30,13:30-20:00; Sa 08:00-12:30,13:30-19:00; Su 09:00-12:30,13:30-18:00",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "newsagent",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10793370310,
+        "lat": 55.7145871,
+        "lon": 37.7912911,
+        "tags": {
+          "check_date": "2023-04-07",
+          "name": "Хлебница",
+          "name:ru": "Хлебница",
+          "opening_hours": "Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "bakery",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10793385606,
+        "lat": 55.7162784,
+        "lon": 37.7911862,
+        "tags": {
+          "check_date": "2023-04-07",
+          "name": "Ивановский текстиль",
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10793436111,
+        "lat": 55.7147616,
+        "lon": 37.7912889,
+        "tags": {
+          "check_date": "2023-04-07",
+          "name": "Красная икра",
+          "opening_hours": "09:00-22:00",
+          "shop": "seafood"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10793464920,
+        "lat": 55.7146796,
+        "lon": 37.7912138,
+        "tags": {
+          "check_date": "2023-04-07",
+          "name": "Корзинка",
+          "name:ru": "Корзинка",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10793464921,
+        "lat": 55.7140084,
+        "lon": 37.7911544,
+        "tags": {
+          "check_date": "2023-04-07",
+          "inscription": "Табак",
+          "opening_hours": "24/7",
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10811617042,
+        "lat": 55.7181201,
+        "lon": 37.7843269,
+        "tags": {
+          "check_date": "2023-04-14",
+          "name": "Золотой прииск",
+          "opening_hours": "10:00-22:00",
+          "shop": "jewelry"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10811623890,
+        "lat": 55.7202005,
+        "lon": 37.7884714,
+        "tags": {
+          "addr:city": "Москва",
+          "addr:housenumber": "4А с1",
+          "addr:postcode": "109456",
+          "addr:street": "улица Паперника",
+          "inscription": "Цветы",
+          "name": "Ермолино",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "butcher",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10811637659,
+        "lat": 55.7209226,
+        "lon": 37.7875786,
+        "tags": {
+          "check_date": "2023-04-14",
+          "name": "Рублёвский",
+          "name:ru": "Рублёвский",
+          "opening_hours": "Mo-Sa 09:00-21:00; Su 09:00-20:00",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "butcher",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10844172571,
+        "lat": 55.7283109,
+        "lon": 37.7761164,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10844172623,
+        "lat": 55.7151667,
+        "lon": 37.7817383,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10844172689,
+        "lat": 55.7189574,
+        "lon": 37.7859118,
+        "tags": {
+          "brand": "Ozon",
+          "brand:en": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "name:en": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10928221442,
+        "lat": 55.7173393,
+        "lon": 37.7867246,
+        "tags": {
+          "contact:email": "info@tairai.ru",
+          "contact:phone": "+7 495 2254242",
+          "contact:website": "https://tairai.ru/",
+          "name": "Тайрай",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "massage"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10932172743,
+        "lat": 55.7230807,
+        "lon": 37.7811685,
+        "tags": {
+          "brand": "Красное&Белое",
+          "brand:en": "Red&White",
+          "brand:ru": "Красное&Белое",
+          "brand:wikidata": "Q24933790",
+          "name": "Красное&Белое",
+          "name:en": "Red&White",
+          "name:ru": "Красное&Белое",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11104771154,
+        "lat": 55.7115312,
+        "lon": 37.7952889,
+        "tags": {
+          "contact:email": "shop208@bi-bi.ru",
+          "contact:phone": "+7 499 7849389",
+          "contact:website": "https://lada-detail.ru",
+          "name": "Lada Dеталь",
+          "name:en": "Lada Dеталь",
+          "name:ru": "Лада Деталь",
+          "opening_hours": "Mo-Su 08:00-23:00",
+          "shop": "car_parts"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11116340079,
+        "lat": 55.7164132,
+        "lon": 37.8133053,
+        "tags": {
+          "contact:email": "support@betcity.ru",
+          "contact:phone": "+7 800 1007475",
+          "contact:website": "https://betcity.ru",
+          "name": "Betcity",
+          "name:en": "Betcity",
+          "name:ru": "Бетсити",
+          "opening_hours": "Mo-Su 11:00-23:00",
+          "shop": "bookmaker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11155987780,
+        "lat": 55.722648,
+        "lon": 37.8040705,
+        "tags": {
+          "contact:email": "misshearth2o2@mail.ru",
+          "contact:phone": "+7 916 5457800",
+          "contact:website": "https://www.misshearth2o2.ru/",
+          "name": "Misshearth2O2",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "chemist"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11161936639,
+        "lat": 55.7223338,
+        "lon": 37.784324,
+        "tags": {
+          "name": "Тепло и комфорт",
+          "shop": "garden_centre",
+          "website": "https://vk.com/ikomfort_ru"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11235238969,
+        "lat": 55.7117694,
+        "lon": 37.7801412,
+        "tags": {
+          "beauty": "skin_care;hair;nails",
+          "name": "Белль Флёр",
+          "opening_hours": "Mo-Su 10:00-21:00",
+          "phone": "+7 (916) 386 60 90",
+          "shop": "beauty",
+          "website": "https://bell-fler.clients.site"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255167065,
+        "lat": 55.7236178,
+        "lon": 37.7798924,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 10:00-18:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255167165,
+        "lat": 55.7208308,
+        "lon": 37.7876709,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255167271,
+        "lat": 55.7210187,
+        "lon": 37.7858577,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255167285,
+        "lat": 55.708505,
+        "lon": 37.7829362,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255167428,
+        "lat": 55.7116075,
+        "lon": 37.7948506,
+        "tags": {
+          "brand": "Ozon",
+          "brand:en": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "name:en": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255167471,
+        "lat": 55.7078138,
+        "lon": 37.7818048,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 10:00-18:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255167541,
+        "lat": 55.724013,
+        "lon": 37.7771083,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255167870,
+        "lat": 55.70724,
+        "lon": 37.8098264,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255168011,
+        "lat": 55.7151437,
+        "lon": 37.7964599,
+        "tags": {
+          "brand": "Ozon",
+          "brand:en": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "name:en": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255168024,
+        "lat": 55.721782,
+        "lon": 37.779476,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255168117,
+        "lat": 55.7150755,
+        "lon": 37.7894433,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255168308,
+        "lat": 55.7171046,
+        "lon": 37.7962368,
+        "tags": {
+          "brand": "Ozon",
+          "brand:en": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "name:en": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11255168496,
+        "lat": 55.7124657,
+        "lon": 37.7932402,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11368376827,
+        "lat": 55.7148819,
+        "lon": 37.786886,
+        "tags": {
+          "contact:email": "info@seafood-shop.ru",
+          "contact:phone": "+7 495 7443953;+7 925 0030053",
+          "contact:website": "https://seafood-shop.ru",
+          "name": "Икорный",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "seafood"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11572467769,
+        "lat": 55.7228854,
+        "lon": 37.8033117,
+        "tags": {
+          "brand": "Магнит",
+          "brand:en": "Magnit",
+          "brand:wikidata": "Q940518",
+          "brand:wikipedia": "ru:Магнит (сеть магазинов)",
+          "contact:email": "info@magnit.ru",
+          "contact:facebook": "https://www.facebook.com/magnitretail",
+          "contact:ok": "https://ok.ru/magnitinfo",
+          "contact:phone": "+7 800 2009002",
+          "contact:twitter": "https://twitter.com/magnitretail",
+          "contact:vk": "https://vk.com/magnitretail",
+          "contact:website": "https://magnit.ru",
+          "contact:youtube": "https://www.youtube.com/channel/UCoWX1GhHlSJGwKpCEJitsoA",
+          "name": "Магнит",
+          "name:en": "Magnit",
+          "name:uk": "Магніт",
+          "operator": "АО \"Тандер\"",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11572467770,
+        "lat": 55.7232164,
+        "lon": 37.8023272,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "name:en": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11572467771,
+        "lat": 55.7224717,
+        "lon": 37.8108338,
+        "tags": {
+          "brand": "Wildberries",
+          "brand:wikidata": "Q24933714",
+          "brand:wikipedia": "ru:Wildberries",
+          "contact:email": "sales@wildberries.ru",
+          "contact:facebook": "https://www.facebook.com/wbbot",
+          "contact:instagram": "https://www.instagram.com/wildberriesru",
+          "contact:odnoklassniki": "http://www.odnoklassniki.ru/wildberries",
+          "contact:ok": "https://ok.ru/wildberries",
+          "contact:telegram": "wbshop_bot",
+          "contact:twitter": "https://twitter.com/wildberries_ru",
+          "contact:viber": "wildberries",
+          "contact:vk": "https://vk.com/wbbot",
+          "contact:website": "https://www.wildberries.ru",
+          "contact:whatsapp": "+7 926 5373137",
+          "contact:youtube": "https://www.youtube.com/user/Wildberriesshop",
+          "name": "Wildberries",
+          "name:en": "Wildberries",
+          "name:ru": "Вайлдберриз",
+          "opening_hours": "10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11572467772,
+        "lat": 55.7232071,
+        "lon": 37.8023666,
+        "tags": {
+          "brand": "Wildberries",
+          "brand:wikidata": "Q24933714",
+          "brand:wikipedia": "ru:Wildberries",
+          "contact:email": "sales@wildberries.ru",
+          "contact:facebook": "https://www.facebook.com/wbbot",
+          "contact:instagram": "https://www.instagram.com/wildberriesru",
+          "contact:odnoklassniki": "http://www.odnoklassniki.ru/wildberries",
+          "contact:ok": "https://ok.ru/wildberries",
+          "contact:telegram": "wbshop_bot",
+          "contact:twitter": "https://twitter.com/wildberries_ru",
+          "contact:viber": "wildberries",
+          "contact:vk": "https://vk.com/wbbot",
+          "contact:website": "https://www.wildberries.ru",
+          "contact:whatsapp": "+7 926 5373137",
+          "contact:youtube": "https://www.youtube.com/user/Wildberriesshop",
+          "name": "Wildberries",
+          "name:en": "Wildberries",
+          "name:ru": "Вайлдберриз",
+          "opening_hours": "10:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11572947678,
+        "lat": 55.7233252,
+        "lon": 37.8022685,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11572947843,
+        "lat": 55.7129836,
+        "lon": 37.7816262,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11572947865,
+        "lat": 55.7095918,
+        "lon": 37.8031692,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "brand:wikipedia": "ru:Ozon.ru",
+          "contact:facebook": "https://www.facebook.com/ozon.ru",
+          "contact:instagram": "https://www.instagram.com/ozonru",
+          "contact:phone": "+7 495 2321000",
+          "contact:twitter": "https://twitter.com/Ozon_ru",
+          "contact:vk": "https://vk.com/ozon",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11668814254,
+        "lat": 55.7238845,
+        "lon": 37.7774452,
+        "tags": {
+          "contact:phone": "+7 800 3017755",
+          "contact:website": "https://www.winelab.ru",
+          "name": "Винлаб",
+          "opening_hours": "Mo-Su 10:00-23:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11782646292,
+        "lat": 55.7154476,
+        "lon": 37.7931495,
+        "tags": {
+          "alt_name": "ДНС",
+          "brand": "DNS",
+          "brand:en": "DNS",
+          "brand:ru": "ДНС",
+          "brand:wikidata": "Q4036922",
+          "contact:email": "Pozert.AE@dns-shop.ru",
+          "contact:phone": "+7 800 7707999",
+          "contact:website": "https://www.dns-shop.ru",
+          "name": "DNS",
+          "name:en": "DNS",
+          "name:ru": "ДНС",
+          "opening_hours": "Mo-Su 10:00-21:00",
+          "shop": "electronics"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11802651225,
+        "lat": 55.7181136,
+        "lon": 37.8079972,
+        "tags": {
+          "brand": "Магнит",
+          "brand:en": "Magnit",
+          "brand:wikidata": "Q940518",
+          "brand:wikipedia": "ru:Магнит (сеть магазинов)",
+          "contact:email": "info@magnit.ru",
+          "contact:facebook": "https://www.facebook.com/magnitretail",
+          "contact:ok": "https://ok.ru/magnitinfo",
+          "contact:phone": "+7 800 2009002",
+          "contact:twitter": "https://twitter.com/magnitretail",
+          "contact:vk": "https://vk.com/magnitretail",
+          "contact:website": "https://magnit.ru",
+          "contact:youtube": "https://www.youtube.com/channel/UCoWX1GhHlSJGwKpCEJitsoA",
+          "name": "Магнит",
+          "name:en": "Magnit",
+          "name:ru": "Магнит",
+          "opening_hours": "Mo-Su 08:00-23:00",
+          "operator": "АО \"Тандер\"",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11861937011,
+        "lat": 55.7121916,
+        "lon": 37.7786726,
+        "tags": {
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "check_date": "2022-11-12",
+          "contact:email": "vopros@5ka.ru",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:ok": "https://ok.ru/pyaterochka",
+          "contact:phone": "+7 800 5555505",
+          "contact:vk": "https://vk.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyatyorochka",
+          "name:ru": "Пятёрочка",
+          "name:uk": "П'ятірочка",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878704000,
+        "lat": 55.7176294,
+        "lon": 37.7934692,
+        "tags": {
+          "shop": "greengrocer"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878704001,
+        "lat": 55.7175138,
+        "lon": 37.7942239,
+        "tags": {
+          "contact:email": "371@kopirka.ru",
+          "contact:phone": "+7 495 6603649",
+          "contact:website": "https://kopirka.ru/offices/ryazanskiy-prospekt-2",
+          "name": "Копирка",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "copyshop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878704003,
+        "lat": 55.7176403,
+        "lon": 37.7941238,
+        "tags": {
+          "name": "P Point",
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878704004,
+        "lat": 55.7175722,
+        "lon": 37.7936957,
+        "tags": {
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878704005,
+        "lat": 55.7175277,
+        "lon": 37.793754,
+        "tags": {
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878704007,
+        "lat": 55.7175123,
+        "lon": 37.7934756,
+        "tags": {
+          "shop": "clothes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878704010,
+        "lat": 55.7176136,
+        "lon": 37.7931862,
+        "tags": {
+          "name": "Табак",
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878704011,
+        "lat": 55.7175043,
+        "lon": 37.793623,
+        "tags": {
+          "name": "Столото",
+          "shop": "lottery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878770025,
+        "lat": 55.7176554,
+        "lon": 37.7926493,
+        "tags": {
+          "name": "МосТабак",
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878770026,
+        "lat": 55.7175919,
+        "lon": 37.7930214,
+        "tags": {
+          "name": "Победа",
+          "shop": "pawnbroker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878770029,
+        "lat": 55.7177068,
+        "lon": 37.7923858,
+        "tags": {
+          "brand": "Супер Лента",
+          "brand:wikidata": "Q4258608",
+          "brand:wikipedia": "ru:Лента (сеть магазинов)",
+          "contact:email": "pr@lenta.com",
+          "contact:facebook": "https://www.facebook.com/lentacom",
+          "contact:instagram": "https://www.instagram.com/lenta_com",
+          "contact:ok": "https://ok.ru/group/53286834208943",
+          "contact:vk": "https://vk.com/lentacom",
+          "contact:website": "https://www.lenta.com",
+          "name": "Лента",
+          "name:ru": "Лента",
+          "operator": "ООО \"Лента\"",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878770032,
+        "lat": 55.7177215,
+        "lon": 37.7926963,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11878785718,
+        "lat": 55.7178026,
+        "lon": 37.7917727,
+        "tags": {
+          "name": "Ваш успех",
+          "shop": "pawnbroker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11909735305,
+        "lat": 55.7174571,
+        "lon": 37.7939478,
+        "tags": {
+          "contact:email": "371@kopirka.ru",
+          "contact:phone": "+7 495 6603600",
+          "contact:website": "https://kopirka.ru/offices/ryazanskiy-prospekt-2",
+          "name": "Копирка",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "copyshop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11958262608,
+        "lat": 55.7109351,
+        "lon": 37.8120178,
+        "tags": {
+          "brand": "МТС",
+          "brand:en": "MTS",
+          "brand:wikidata": "Q1368919",
+          "contact:phone": "+7 800 2500890",
+          "contact:website": "https://moskva.mts.ru/personal/podderzhka/zoni-obsluzhivaniya/offices/KF47_fr",
+          "name": "МТС",
+          "name:en": "MTS",
+          "name:ru": "МТС",
+          "office": "telecommunication",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "mobile_phone"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11986498553,
+        "lat": 55.7134399,
+        "lon": 37.7958626,
+        "tags": {
+          "shop": "greengrocer"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11986498554,
+        "lat": 55.7133757,
+        "lon": 37.7958595,
+        "tags": {
+          "brand": "Яндекс.Маркет",
+          "brand:en": "Yandex.Market",
+          "brand:ru": "Яндекс.Маркет",
+          "brand:wikidata": "Q4537982",
+          "name": "Яндекс.Маркет",
+          "name:en": "Yandex.Market",
+          "name:ru": "Яндекс.Маркет",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11986498555,
+        "lat": 55.713255,
+        "lon": 37.7958402,
+        "tags": {
+          "shop": "optician"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11986498558,
+        "lat": 55.7132998,
+        "lon": 37.7958536,
+        "tags": {
+          "shop": "car_parts"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11986517370,
+        "lat": 55.7131395,
+        "lon": 37.7952967,
+        "tags": {
+          "shop": "beauty"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12084711554,
+        "lat": 55.71708,
+        "lon": 37.7918428,
+        "tags": {
+          "contact:phone": "+7 800 2349999",
+          "contact:website": "https://sunlight.net",
+          "name": "Sunlight",
+          "opening_hours": "Mo-Su 10:00-21:00",
+          "shop": "jewelry"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12084711572,
+        "lat": 55.7108396,
+        "lon": 37.8119255,
+        "tags": {
+          "contact:phone": "+7 800 2349999",
+          "contact:website": "https://sunlight.net",
+          "name": "Sunlight",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "jewelry"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12096706686,
+        "lat": 55.7182144,
+        "lon": 37.7841711,
+        "tags": {
+          "contact:phone": "+7 800 6000001",
+          "contact:website": "https://www.avito.ru",
+          "name": "Авито",
+          "opening_hours": "Mo-Su 10:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12096714414,
+        "lat": 55.7108156,
+        "lon": 37.8119019,
+        "tags": {
+          "contact:phone": "+7 800 6000001",
+          "contact:website": "https://www.avito.ru",
+          "name": "Авито",
+          "opening_hours": "Mo-Su 10:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12112402195,
+        "lat": 55.7232177,
+        "lon": 37.7794043,
+        "tags": {
+          "contact:phone": "+7 800 6000001",
+          "contact:website": "https://www.avito.ru",
+          "name": "Авито",
+          "name:en": "Avito",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12142096840,
+        "lat": 55.72842,
+        "lon": 37.7764013,
+        "tags": {
+          "brand": "Авито",
+          "brand:ru": "Авито",
+          "brand:wikidata": "Q4034642",
+          "contact:phone": "+7 800 6000001",
+          "contact:website": "https://www.avito.ru",
+          "name": "Авито",
+          "name:en": "Avito",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12142096882,
+        "lat": 55.7073403,
+        "lon": 37.8104122,
+        "tags": {
+          "brand": "Авито",
+          "brand:ru": "Авито",
+          "brand:wikidata": "Q4034642",
+          "contact:phone": "+7 800 6000001",
+          "contact:website": "https://www.avito.ru",
+          "name": "Авито",
+          "name:en": "Avito",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12152147456,
+        "lat": 55.7171431,
+        "lon": 37.796136,
+        "tags": {
+          "brand": "Яндекс.Маркет",
+          "brand:en": "Yandex.Market",
+          "brand:ru": "Яндекс.Маркет",
+          "brand:wikidata": "Q4537982",
+          "brand:wikipedia": "ru:Яндекс Маркет",
+          "contact:phone": "+7 495 4143000",
+          "contact:telegram": "yndx_market",
+          "contact:vk": "https://vk.com/yandex.market",
+          "contact:website": "https://market.yandex.ru",
+          "name": "Яндекс.Маркет",
+          "name:en": "Yandex.Market",
+          "name:ru": "Яндекс.Маркет",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12152147457,
+        "lat": 55.7171743,
+        "lon": 37.7962407,
+        "tags": {
+          "shop": "tobacco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12152147458,
+        "lat": 55.7171865,
+        "lon": 37.7963393,
+        "tags": {
+          "shop": "hairdresser"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12192686464,
+        "lat": 55.7174051,
+        "lon": 37.7886532,
+        "tags": {
+          "check_date": "2024-09-22",
+          "inscription": "Обувь",
+          "opening_hours": "10:00-20:00",
+          "shop": "shoes",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12199133481,
+        "lat": 55.723164,
+        "lon": 37.7795202,
+        "tags": {
+          "contact:phone": "+7 499 3915622",
+          "contact:website": "https://boxberry.ru",
+          "name": "Boxberry",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12199133559,
+        "lat": 55.7151516,
+        "lon": 37.7974303,
+        "tags": {
+          "contact:phone": "+7 499 3915622",
+          "contact:website": "https://boxberry.ru",
+          "name": "Boxberry",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12199133691,
+        "lat": 55.7072811,
+        "lon": 37.8098752,
+        "tags": {
+          "contact:phone": "+7 499 3915622",
+          "contact:website": "https://boxberry.ru",
+          "name": "Boxberry",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12199133788,
+        "lat": 55.7283443,
+        "lon": 37.7761282,
+        "tags": {
+          "contact:phone": "+7 499 3915622",
+          "contact:website": "https://boxberry.ru",
+          "name": "Boxberry",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12238399256,
+        "lat": 55.7227332,
+        "lon": 37.8038113,
+        "tags": {
+          "contact:phone": "+7 800 3017755",
+          "contact:website": "https://www.winelab.ru",
+          "name": "Винлаб",
+          "opening_hours": "Mo-Su 10:00-23:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12246791798,
+        "lat": 55.7075793,
+        "lon": 37.7817213,
+        "tags": {
+          "brand": "ВкусВилл",
+          "brand:wikidata": "Q57271676",
+          "contact:email": "info@izbenka.msk.ru",
+          "contact:facebook": "https://www.facebook.com/vkusvill.ru",
+          "contact:instagram": "https://www.instagram.com/vkusvill_ru",
+          "contact:telegram": "https://telegram.me/vkusvillbot",
+          "contact:twitter": "https://twitter.com/we_are_vkusvill",
+          "contact:vk": "https://vk.com/vkusvill_ru",
+          "contact:website": "https://vkusvill.ru",
+          "name": "ВкусВилл",
+          "name:ru": "ВкусВилл",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12336599296,
+        "lat": 55.7128299,
+        "lon": 37.8039781,
+        "tags": {
+          "brand": "Ароматный мир",
+          "brand:wikidata": "Q109852336",
+          "contact:email": "info@amwine.ru",
+          "contact:phone": "+7 495 7775190-4235;88007777290",
+          "contact:website": "https://amwine.ru/",
+          "name": "Ароматный мир",
+          "opening_hours": "Mo-Sa 09:30-22:30; Su 10:00-22:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12336683025,
+        "lat": 55.7135203,
+        "lon": 37.7778588,
+        "tags": {
+          "brand": "Авито",
+          "brand:ru": "Авито",
+          "brand:wikidata": "Q4034642",
+          "contact:phone": "+7 800 6000001",
+          "contact:website": "https://www.avito.ru",
+          "name": "Авито",
+          "name:en": "Avito",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12357547714,
+        "lat": 55.7110296,
+        "lon": 37.8125677,
+        "tags": {
+          "contact:phone": "+7 495 7907073",
+          "contact:website": "https://www.dogeat.ru/",
+          "name": "Старая ферма",
+          "opening_hours": "Mo-Su 09:00-22:00",
+          "shop": "pet"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12357623175,
+        "lat": 55.7116059,
+        "lon": 37.8040044,
+        "tags": {
+          "contact:phone": "+7 800 3017755",
+          "contact:website": "https://www.winelab.ru",
+          "name": "Винлаб",
+          "opening_hours": "Mo-Su 10:00-23:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12357641909,
+        "lat": 55.7135391,
+        "lon": 37.7774452,
+        "tags": {
+          "contact:phone": "+7 499 3915622",
+          "contact:website": "https://boxberry.ru",
+          "name": "Boxberry",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12395387293,
+        "lat": 55.7151914,
+        "lon": 37.8103693,
+        "tags": {
+          "brand": "Авито",
+          "brand:ru": "Авито",
+          "brand:wikidata": "Q4034642",
+          "contact:phone": "+7 800 6000001",
+          "contact:website": "https://www.avito.ru",
+          "name": "Авито",
+          "name:en": "Avito",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12395417571,
+        "lat": 55.707849,
+        "lon": 37.7818258,
+        "tags": {
+          "brand": "Авито",
+          "brand:ru": "Авито",
+          "brand:wikidata": "Q4034642",
+          "contact:phone": "+7 800 6000001",
+          "contact:website": "https://www.avito.ru",
+          "name": "Авито",
+          "name:en": "Avito",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12497757198,
+        "lat": 55.7160738,
+        "lon": 37.7865025,
+        "tags": {
+          "contact:phone": "+7 499 3915622",
+          "contact:website": "https://boxberry.ru",
+          "name": "Boxberry",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12497965818,
+        "lat": 55.7136887,
+        "lon": 37.7902983,
+        "tags": {
+          "brand": "Авито",
+          "brand:ru": "Авито",
+          "brand:wikidata": "Q4034642",
+          "contact:phone": "+7 800 6000001",
+          "contact:website": "https://www.avito.ru",
+          "name": "Авито",
+          "name:en": "Avito",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12541109196,
+        "lat": 55.7108746,
+        "lon": 37.811962,
+        "tags": {
+          "contact:phone": "+7 800 2501955",
+          "contact:website": "https://sunlight.net/lombard/",
+          "name": "Sunlight",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "pawnbroker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12600040249,
+        "lat": 55.717723,
+        "lon": 37.7849945,
+        "tags": {
+          "contact:email": "389@kopirka.ru",
+          "contact:phone": "+7 495 6603649",
+          "contact:website": "https://kopirka.ru/offices/okskaya",
+          "name": "Копирка",
+          "opening_hours": "Mo-Fr 09:00-11:30,12:00-21:00; Sa-Su 10:00-11:30,12:00-19:00",
+          "shop": "copyshop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12600088435,
+        "lat": 55.7135648,
+        "lon": 37.7959176,
+        "tags": {
+          "brand": "Авито",
+          "brand:ru": "Авито",
+          "brand:wikidata": "Q4034642",
+          "contact:phone": "+7 800 6000001",
+          "contact:website": "https://www.avito.ru",
+          "name": "Авито",
+          "name:en": "Avito",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12840841648,
+        "lat": 55.7221435,
+        "lon": 37.7795463,
+        "tags": {
+          "name": "Betone Women",
+          "shop": "beauty"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12876952593,
+        "lat": 55.7133481,
+        "lon": 37.8024746,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "contact:phone": "+7 495 2321000",
+          "contact:website": "https://www.ozon.ru/",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12876952594,
+        "lat": 55.7130322,
+        "lon": 37.8033464,
+        "tags": {
+          "brand": "Дикси",
+          "brand:en": "Dixy",
+          "brand:ru": "Дикси",
+          "brand:wikidata": "Q4161561",
+          "name": "Дикси",
+          "opening_hours": "Mo-Su 08:00-23:00",
+          "payment:cards": "yes",
+          "payment:cash": "yes",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12899340001,
+        "lat": 55.713527,
+        "lon": 37.7774127,
+        "tags": {
+          "addr:housenumber": "7",
+          "addr:street": "улица Фёдора Полетаева",
+          "name": "Яндекс Маркет",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12899340401,
+        "lat": 55.7133688,
+        "lon": 37.7779176,
+        "tags": {
+          "addr:housenumber": "7",
+          "addr:street": "улица Фёдора Полетаева",
+          "name": "Красное&Белое",
+          "opening_hours": "Mo-Su 09:00-22:00",
+          "shop": "alcohol"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12914387654,
+        "lat": 55.718486,
+        "lon": 37.7845292,
+        "tags": {
+          "building": "kiosk",
+          "building:levels": "1",
+          "shop": "newsagent"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12924616756,
+        "lat": 55.7222952,
+        "lon": 37.8118663,
+        "tags": {
+          "brand": "Ермолино",
+          "brand:wikidata": "Q109995205",
+          "contact:ok": "http://ok.ru/group/53342079549623",
+          "contact:vk": "https://vk.com/produkty.ermolino",
+          "contact:website": "https://www.ermolino-produkty.ru",
+          "contact:youtube": "https://www.youtube.com/channel/UCD-dmrfYF1inL9e8MaRFotw",
+          "name": "Ермолино",
+          "name:en": "Yermolino",
+          "name:ru": "Ермолино",
+          "shop": "frozen_food"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12924616757,
+        "lat": 55.7222628,
+        "lon": 37.8119749,
+        "tags": {
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:ru": "Пятёрочка",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "contact:email": "vopros@5ka.ru",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:ok": "https://ok.ru/pyaterochka",
+          "contact:phone": "+7 800 5555505",
+          "contact:vk": "https://vk.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "name:ru": "Пятёрочка",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12924616758,
+        "lat": 55.7221797,
+        "lon": 37.8121653,
+        "tags": {
+          "brand": "ВкусВилл",
+          "contact:email": "info@izbenka.msk.ru",
+          "contact:facebook": "https://www.facebook.com/vkusvill.ru",
+          "contact:instagram": "https://www.instagram.com/vkusvill_ru",
+          "contact:phone": "+7 495 6638602",
+          "contact:telegram": "https://telegram.me/vkusvillbot",
+          "contact:twitter": "https://twitter.com/we_are_vkusvill",
+          "contact:vk": "https://vk.com/vkusvill_ru",
+          "contact:website": "https://vkusvill.ru",
+          "name": "ВкусВилл",
+          "name:ru": "ВкусВилл",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12924616759,
+        "lat": 55.7221872,
+        "lon": 37.8122364,
+        "tags": {
+          "brand": "У Палыча",
+          "contact:email": "com@palich.ru",
+          "contact:phone": "+7 800 3330163",
+          "contact:website": "https://palich.ru",
+          "name": "У Палыча",
+          "name:ru": "У Палыча",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12941256643,
+        "lat": 55.708301,
+        "lon": 37.807035,
+        "tags": {
+          "name": "Алькор",
+          "shop": "car_repair"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12989133044,
+        "lat": 55.7120535,
+        "lon": 37.8145043,
+        "tags": {
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13001029424,
+        "lat": 55.7151564,
+        "lon": 37.8103379,
+        "tags": {
+          "brand": "Wildberries",
+          "brand:wikidata": "Q24933714",
+          "brand:wikipedia": "ru:Wildberries",
+          "check_date": "2025-07-15",
+          "contact:email": "sales@wildberries.ru",
+          "contact:facebook": "https://www.facebook.com/wbbot",
+          "contact:instagram": "https://www.instagram.com/wildberriesru",
+          "contact:ok": "https://ok.ru/wildberries",
+          "contact:telegram": "wbshop_bot",
+          "contact:twitter": "https://twitter.com/wildberries_ru",
+          "contact:viber": "wildberries",
+          "contact:vk": "https://vk.com/wbbot",
+          "contact:website": "https://www.wildberries.ru",
+          "contact:whatsapp": "+7 926 5373137",
+          "name": "Wildberries",
+          "name:en": "Wildberries",
+          "name:ru": "Вайлдберриз",
+          "opening_hours": "10:00-21:00",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13001029429,
+        "lat": 55.7168301,
+        "lon": 37.8115687,
+        "tags": {
+          "brand": "Ozon",
+          "brand:wikidata": "Q2365235",
+          "check_date": "2025-07-15",
+          "contact:phone": "+7 495 2321000",
+          "contact:website": "https://www.ozon.ru",
+          "name": "Ozon",
+          "opening_hours": "10:00-22:00",
+          "shop": "outpost",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13005980295,
+        "lat": 55.7093375,
+        "lon": 37.8051464,
+        "tags": {
+          "description": "Фирменный офис продаж производителя стройматериалов, материалов для наружной отделки",
+          "email": "info@grandline.ru",
+          "name": "Grand Line",
+          "opening_hours": "Mo-Fr 08:00-18:00 Sat 10:00-17:00",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "phone": "+7 (800) 101 45 40",
+          "shop": "doityourself",
+          "website": "https://www.grandline.ru"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13330536647,
+        "lat": 55.7127189,
+        "lon": 37.7801236,
+        "tags": {
+          "brand": "Wildberries",
+          "brand:wikidata": "Q24933714",
+          "brand:wikipedia": "ru:Wildberries",
+          "contact:email": "sales@wildberries.ru",
+          "contact:facebook": "https://www.facebook.com/wbbot",
+          "contact:instagram": "https://www.instagram.com/wildberriesru",
+          "contact:ok": "https://ok.ru/wildberries",
+          "contact:phone": "+7 800 1007505",
+          "contact:telegram": "wbshop_bot",
+          "contact:twitter": "https://twitter.com/wildberries_ru",
+          "contact:viber": "wildberries",
+          "contact:vk": "https://vk.com/wbbot",
+          "contact:website": "https://www.wildberries.ru",
+          "contact:whatsapp": "+7 926 5373137",
+          "name": "Wildberries",
+          "name:en": "Wildberries",
+          "name:ru": "Вайлдберриз",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13506310701,
+        "lat": 55.7157681,
+        "lon": 37.7897866,
+        "tags": {
+          "addr:housenumber": "3",
+          "addr:street": "Зеленодольская улица",
+          "name": "OldBoy",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "phone": "+74951214941;+79152764156",
+          "shop": "hairdresser",
+          "website": "https://oldboybarbershop.com/moscow/zelenodolskaya"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13786684011,
+        "lat": 55.7249726,
+        "lon": 37.7991312,
+        "tags": {
+          "brand": "Wildberries",
+          "brand:en": "Wildberries",
+          "brand:wikidata": "Q24933714",
+          "name": "Wildberries",
+          "name:en": "Wildberries",
+          "shop": "outpost"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14278303301,
+        "lat": 55.7072392,
+        "lon": 37.8132745,
+        "tags": {
+          "addr:housenumber": "13 к5",
+          "addr:street": "Ферганская улица",
+          "name": "Ozon",
+          "opening_hours": "Mo-Su 10:00-22:00",
+          "shop": "outpost",
+          "website": "http://ozon.ru"
+        }
+      },
+      {
+        "type": "way",
+        "id": 29386068,
+        "center": {
+          "lat": 55.7108376,
+          "lon": 37.8121486
+        },
+        "nodes": [
+          323217211,
+          323217213,
+          9684638949,
+          323217214,
+          323217212,
+          323217211
+        ],
+        "tags": {
+          "addr:city": "Москва",
+          "addr:country": "RU",
+          "addr:housenumber": "6",
+          "addr:postcode": "109444",
+          "addr:street": "Сормовская улица",
+          "building": "retail",
+          "building:colour": "yellow;grey",
+          "building:levels": "2",
+          "building:material": "metal",
+          "name": "Торговый центр \"Да\"",
+          "opening_hours": "Mo-Su 09:00-22:00",
+          "roof:angle": "20",
+          "roof:colour": "white",
+          "roof:material": "metal",
+          "roof:shape": "gabled",
+          "shop": "mall",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "way",
+        "id": 39524885,
+        "center": {
+          "lat": 55.7181438,
+          "lon": 37.784052
+        },
+        "nodes": [
+          473506139,
+          3013019480,
+          473506140,
+          4755903071,
+          473506141,
+          473506142,
+          3013019479,
+          3013019476,
+          3013019477,
+          3013019478,
+          473506143,
+          473506144,
+          473506139
+        ],
+        "tags": {
+          "addr:housenumber": "30 к2",
+          "addr:street": "Рязанский проспект",
+          "building": "retail",
+          "building:colour": "lightgrey",
+          "building:levels": "4",
+          "building:material": "porcelain_stoneware",
+          "name": "Торговый центр \"Рязанский\"",
+          "name:uk": "Торговий центр \"Рязанський\"",
+          "roof:colour": "grey",
+          "roof:material": "tar_paper",
+          "roof:shape": "flat",
+          "shop": "mall"
+        }
+      },
+      {
+        "type": "way",
+        "id": 42065510,
+        "center": {
+          "lat": 55.7265148,
+          "lon": 37.8133929
+        },
+        "nodes": [
+          522446650,
+          1872294793,
+          522446652,
+          522446654,
+          522446655,
+          522446650
+        ],
+        "tags": {
+          "addr:city": "Москва",
+          "addr:housenumber": "12А",
+          "addr:street": "улица Молдагуловой",
+          "brand": "Магнит",
+          "brand:en": "Magnit",
+          "brand:ru": "Магнит",
+          "brand:wikidata": "Q940518",
+          "brand:wikipedia": "ru:Магнит (сеть магазинов)",
+          "building": "retail",
+          "building:levels": "1",
+          "name": "Магнит",
+          "name:en": "Magnit",
+          "name:ru": "Магнит",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "way",
+        "id": 45895697,
+        "center": {
+          "lat": 55.7199835,
+          "lon": 37.7762144
+        },
+        "nodes": [
+          585066312,
+          5256094137,
+          5256094138,
+          585066314,
+          5256094098,
+          585066315,
+          585066316,
+          5256094088,
+          585066312
+        ],
+        "tags": {
+          "addr:housenumber": "24 к3",
+          "addr:street": "Рязанский проспект",
+          "building": "retail",
+          "building:levels": "2",
+          "contact:phone": "+7 495 2665479",
+          "contact:website": "https://www.rolf.ru",
+          "internet_access": "wlan",
+          "name": "Рольф Восток",
+          "opening_hours": "Mo-Su 08:00-22:00",
+          "operator": "Рольф",
+          "service": "dealer",
+          "shop": "car"
+        }
+      },
+      {
+        "type": "way",
+        "id": 56824357,
+        "center": {
+          "lat": 55.707196,
+          "lon": 37.7931152
+        },
+        "nodes": [
+          710701871,
+          710701875,
+          710701878,
+          710701881,
+          710701887,
+          710701889,
+          323783814,
+          323783807,
+          710701871
+        ],
+        "tags": {
+          "brand": "Магнит",
+          "brand:wikidata": "Q940518",
+          "brand:wikipedia": "ru:Магнит (сеть магазинов)",
+          "building:levels": "1",
+          "building:part": "commercial",
+          "contact:email": "info@magnit.ru",
+          "contact:phone": "+7 800 2009002",
+          "contact:twitter": "https://twitter.com/magnit_info",
+          "contact:website": "http://magnit-info.ru",
+          "name": "Магнит",
+          "name:en": "Magnit",
+          "operator": "АО \"Тандер\"",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "way",
+        "id": 56824358,
+        "center": {
+          "lat": 55.7081524,
+          "lon": 37.7903678
+        },
+        "nodes": [
+          710701896,
+          710701899,
+          710701902,
+          710701904,
+          710701914,
+          710701917,
+          323784760,
+          323784765,
+          710701896
+        ],
+        "tags": {
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "building:levels": "1",
+          "building:part": "commercial",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:phone": "+7 800 5555505",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyatyorochka",
+          "opening_hours": "Mo-Su 09:00-23:00",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "way",
+        "id": 119502465,
+        "center": {
+          "lat": 55.7245592,
+          "lon": 37.7979187
+        },
+        "nodes": [
+          1342573700,
+          1342573779,
+          1342573595,
+          1342573724,
+          1342573650,
+          1342573638,
+          1342573626,
+          1342573731,
+          1342573667,
+          1342573801,
+          1342573700
+        ],
+        "tags": {
+          "addr:city": "Москва",
+          "addr:housenumber": "15 с2",
+          "addr:street": "аллея Первой Маёвки",
+          "amenity": "ski_rental",
+          "building": "commercial",
+          "building:colour": "yellow",
+          "building:levels": "3",
+          "building:material": "plaster",
+          "name": "Прокат сноубордов",
+          "roof:angle": "30",
+          "roof:colour": "lightgrey",
+          "roof:material": "metal",
+          "roof:shape": "hipped",
+          "shop": "outdoor",
+          "website": "www.mistergun.ru"
+        }
+      },
+      {
+        "type": "way",
+        "id": 166674896,
+        "center": {
+          "lat": 55.7219174,
+          "lon": 37.7961044
+        },
+        "nodes": [
+          1781290232,
+          1781290229,
+          1781290228,
+          1781290230,
+          1781290232
+        ],
+        "tags": {
+          "addr:housenumber": "22 c2",
+          "addr:street": "улица Паперника",
+          "building": "retail",
+          "building:colour": "lightgrey;yellow",
+          "building:levels": "1",
+          "building:material": "metal_plates",
+          "roof:colour": "lightgrey",
+          "roof:material": "metal",
+          "roof:shape": "flat",
+          "shop": "car_repair"
+        }
+      },
+      {
+        "type": "way",
+        "id": 244094677,
+        "center": {
+          "lat": 55.7113601,
+          "lon": 37.8131163
+        },
+        "nodes": [
+          2514445509,
+          2514445511,
+          2514445522,
+          2514445515,
+          2514445509
+        ],
+        "tags": {
+          "building": "yes",
+          "building:levels": "1",
+          "shop": "kiosk"
+        }
+      },
+      {
+        "type": "way",
+        "id": 244094684,
+        "center": {
+          "lat": 55.7114191,
+          "lon": 37.8131808
+        },
+        "nodes": [
+          2514445519,
+          2514445525,
+          2514445533,
+          2514445529,
+          2514445519
+        ],
+        "tags": {
+          "building": "yes",
+          "building:levels": "1",
+          "shop": "kiosk"
+        }
+      },
+      {
+        "type": "way",
+        "id": 324151218,
+        "center": {
+          "lat": 55.7079526,
+          "lon": 37.7879036
+        },
+        "nodes": [
+          3308912982,
+          13811143540,
+          3308912983,
+          3336485398,
+          3308912985,
+          3308912982
+        ],
+        "tags": {
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyatyorochka",
+          "not:brand:wikidata": "Q1768969",
+          "shop": "supermarket"
+        }
+      },
+      {
+        "type": "way",
+        "id": 368602079,
+        "center": {
+          "lat": 55.718305,
+          "lon": 37.7886362
+        },
+        "nodes": [
+          1430614864,
+          3724545056,
+          3724545057,
+          3724545058,
+          1430614864
+        ],
+        "tags": {
+          "building": "kiosk",
+          "building:levels": "1",
+          "inscription": "Цветы",
+          "shop": "florist"
+        }
+      },
+      {
+        "type": "way",
+        "id": 405874846,
+        "center": {
+          "lat": 55.7104863,
+          "lon": 37.7841696
+        },
+        "nodes": [
+          4080168948,
+          4080168949,
+          4755903074,
+          4080168950,
+          4080168951,
+          4080168948
+        ],
+        "tags": {
+          "addr:housenumber": "15 к4 с1_2",
+          "addr:street": "улица Фёдора Полетаева",
+          "alt_name": "Пятерочка",
+          "brand": "Пятёрочка",
+          "brand:en": "Pyaterochka",
+          "brand:wikidata": "Q1768969",
+          "brand:wikipedia": "ru:Пятёрочка",
+          "building": "retail",
+          "building:levels": "1",
+          "contact:facebook": "https://www.facebook.com/pyaterochka",
+          "contact:website": "https://5ka.ru",
+          "name": "Пятёрочка",
+          "name:en": "Pyaterochka",
+          "opening_hours": "Mo-Su 09:00-22:00",
+          "phone": "+7 800 5555505",
+          "shop": "supermarket"
+        }
+      }
+    ]
+  }
+}
