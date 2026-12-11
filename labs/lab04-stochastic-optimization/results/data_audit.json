@@ -1,0 +1,43 @@
+{
+  "mirror_passage_ids_verified": 31490,
+  "jaccard_threshold": 0.8,
+  "near_matches": {
+    "train:validation": {
+      "passages": 0,
+      "queries": 2
+    },
+    "train:test": {
+      "passages": 0,
+      "queries": 0
+    },
+    "validation:test": {
+      "passages": 0,
+      "queries": 0
+    }
+  },
+  "examples": {
+    "train:validation": {
+      "passages": [],
+      "queries": [
+        {
+          "left": "train:1804",
+          "right": "train:2245",
+          "jaccard": 0.8
+        },
+        {
+          "left": "train:2365",
+          "right": "train:4819",
+          "jaccard": 0.8333333333333334
+        }
+      ]
+    },
+    "train:test": {
+      "passages": [],
+      "queries": []
+    },
+    "validation:test": {
+      "passages": [],
+      "queries": []
+    }
+  }
+}

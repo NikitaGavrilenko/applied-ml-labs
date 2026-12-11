@@ -1,0 +1,48 @@
+{
+  "selected_method": "AdamW",
+  "baseline": "Momentum",
+  "lr": {
+    "AdamW": 0.0001,
+    "Momentum": 0.001
+  },
+  "scoring": "mean validation nDCG@5",
+  "historical_baseline": "AdamW",
+  "grid": {
+    "AdamW": [
+      {
+        "lr": 1e-05,
+        "mean_ndcg5": 0.5062989148574741
+      },
+      {
+        "lr": 0.0001,
+        "mean_ndcg5": 0.5434270225495047
+      },
+      {
+        "lr": 0.001,
+        "mean_ndcg5": 0.3566241611903558
+      },
+      {
+        "lr": 0.01,
+        "mean_ndcg5": 0.35596111126359653
+      }
+    ],
+    "Momentum": [
+      {
+        "lr": 1e-05,
+        "mean_ndcg5": 0.5096581636133348
+      },
+      {
+        "lr": 0.0001,
+        "mean_ndcg5": 0.5071476149736751
+      },
+      {
+        "lr": 0.001,
+        "mean_ndcg5": 0.5389708177458439
+      },
+      {
+        "lr": 0.01,
+        "mean_ndcg5": 0.5272744857385077
+      }
+    ]
+  }
+}

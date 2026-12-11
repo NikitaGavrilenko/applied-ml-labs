@@ -1,0 +1,55 @@
+{
+  "omitted_queries": [
+    "train:2245",
+    "train:4819"
+  ],
+  "omitted_pairs": 21,
+  "overlaps_transfer_validation": 0,
+  "repeated_runs": 240,
+  "original_method": "AdamW",
+  "clean_method": "AdamW",
+  "original_lr": 0.03,
+  "clean_lr": 0.03,
+  "validation": {
+    "SGD": {
+      "original_lr": 0.1,
+      "clean_lr": 0.1,
+      "clean_f1": 0.5709755453724894
+    },
+    "Momentum": {
+      "original_lr": 0.03,
+      "clean_lr": 0.03,
+      "clean_f1": 0.5778097810009981
+    },
+    "Nesterov": {
+      "original_lr": 0.03,
+      "clean_lr": 0.03,
+      "clean_f1": 0.5776417819180519
+    },
+    "AdaGrad": {
+      "original_lr": 0.1,
+      "clean_lr": 0.1,
+      "clean_f1": 0.5719712930376837
+    },
+    "RMSprop": {
+      "original_lr": 0.03,
+      "clean_lr": 0.03,
+      "clean_f1": 0.5752660570356961
+    },
+    "Adam": {
+      "original_lr": 0.01,
+      "clean_lr": 0.01,
+      "clean_f1": 0.5731353260908543
+    },
+    "AdamW": {
+      "original_lr": 0.03,
+      "clean_lr": 0.03,
+      "clean_f1": 0.5886613254548877
+    },
+    "RAdam": {
+      "original_lr": 0.03,
+      "clean_lr": 0.03,
+      "clean_f1": 0.5714956834198167
+    }
+  }
+}

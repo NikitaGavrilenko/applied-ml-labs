@@ -1,0 +1,8 @@
+{
+  "deterministic_replays": 40,
+  "main_grid_runs": 240,
+  "sensitivity_and_stress_runs": 320,
+  "complete_runs": 560,
+  "finite_final_runs": 560,
+  "unstable_runs": 24
+}

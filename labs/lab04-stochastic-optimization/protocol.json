@@ -1,0 +1,88 @@
+{
+  "data": {
+    "validation_queries": 320,
+    "test_queries": 320,
+    "split_salt": "lab04-miracl-v1",
+    "transfer_validation_queries": 48
+  },
+  "main": {
+    "methods": [
+      "SGD",
+      "Momentum",
+      "Nesterov",
+      "AdaGrad",
+      "RMSprop",
+      "Adam",
+      "AdamW",
+      "RAdam"
+    ],
+    "seeds": [
+      13,
+      29,
+      43,
+      61,
+      83
+    ],
+    "lr": [
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1
+    ],
+    "steps": 360,
+    "eval_every": 60,
+    "batch": 128,
+    "decay": 0.01,
+    "threshold": 0.53,
+    "quality_margin": 0.003,
+    "dropout": 0.15,
+    "sensitivity_lr_factors": [
+      0.3333333333333333,
+      3
+    ],
+    "sensitivity_batches": [
+      64,
+      256
+    ],
+    "sensitivity_decay": [
+      0,
+      0.1
+    ],
+    "markov_stay": 0.95,
+    "markov_high": 0.85,
+    "markov_low": 0.15,
+    "probe_batches": 24,
+    "probe_steps": [
+      0,
+      180,
+      360
+    ]
+  },
+  "transfer": {
+    "steps": 64,
+    "batch": 2,
+    "eval_batch": 16,
+    "max_tokens": 256,
+    "lr": [
+      0.00001,
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "tune_seeds": [
+      101,
+      103
+    ],
+    "seeds": [
+      13,
+      29,
+      43,
+      61,
+      83
+    ],
+    "decay": 0,
+    "bootstrap": 5000
+  }
+}

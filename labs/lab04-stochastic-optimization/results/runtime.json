@@ -1,0 +1,14 @@
+{
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+  "torch": "2.12.1+cpu",
+  "sklearn": "1.7.2",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "cpu_threads": 1,
+  "protocol_sha256": "07277faf09a75ba7507acc45d64c4edbd00a66c0d15518552be993c6918bad04",
+  "data_sha256": "9d5bd6148c0321374c611ae18ac9b5bba563f4da112b2b033eee132d43a0589f",
+  "feature_count": 20,
+  "median_train_passage_words": 91.0
+}

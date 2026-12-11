@@ -1,0 +1,7 @@
+{
+  "rebuilt_split_hashes": true,
+  "independently_scored_classifier_runs": 40,
+  "independently_scored_transfer_query_seed_method_cells": 3200,
+  "verified_test_means_and_intervals": true,
+  "verified_validation_selections": true
+}

@@ -1,0 +1,23 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weight_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "label_ids": [
+    15,
+    16
+  ],
+  "comparison_sha256": "ab6c8b55464edf3f9b363d5ad6a05e633d97c798a1c132154b86f72dfd76f9f1",
+  "config_sha256": "07277faf09a75ba7507acc45d64c4edbd00a66c0d15518552be993c6918bad04",
+  "precision": "float32, SDPA, deterministic",
+  "packages": {
+    "torch": "2.7.1+cu128",
+    "transformers": "4.51.3",
+    "peft": "0.15.2",
+    "accelerate": "1.6.0",
+    "numpy": "2.2.6"
+  }
+}

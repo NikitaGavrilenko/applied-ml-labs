@@ -1,0 +1,11 @@
+{
+  "tuning_runs": 16,
+  "test_runs": 10,
+  "base_model_weights_checked": true,
+  "test_pairs": 3334,
+  "test_queries": 320,
+  "truncated_pair_fraction": 0.9070185962807439,
+  "replay_max_abs_loss_error": 0.0,
+  "replay_max_abs_score_error": 0.0,
+  "numeric_matches_with_saved_test_summaries": 6
+}
